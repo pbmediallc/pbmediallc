@@ -9,7 +9,7 @@ function showView() {
     else control.removeAttribute("aria-current");
   }
   for (const view of views) view.hidden = "#" + view.id !== selection.hash;
-  document.title = "B.R.A.I.N. · Karte — " + selection.textContent;
+  document.title = "B.R.A.I.N. — " + selection.textContent;
 }
 
 for (const control of controls) {

@@ -40,12 +40,6 @@ h1 {
   line-height: 1.1;
   letter-spacing: -0.055em;
 }
-h1 span {
-  font:
-    italic 1em Georgia,
-    serif;
-  color: var(--accent);
-}
 p {
   margin: 8px 0 0;
   color: var(--muted);

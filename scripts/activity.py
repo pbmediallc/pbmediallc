@@ -13,16 +13,23 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = "https://github.com/users/pbmediallc/contributions"
 DAY = timedelta(days=1)
-MONTHS = ("Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez")
+# Display the week containing the end of April; the exact project-start day is unknown.
+APRIL_END = date(2026, 4, 30)
+PROJECT_WEEK = APRIL_END - APRIL_END.weekday() * DAY
+# Earliest nonzero square in the verified GitHub snapshot. Earlier API evidence wins.
+FIRST_CONFIRMED = date(2026, 6, 22)
+MONTHS = ("Jan", "Feb", "Mär", "Apr", "Mai", "Juni", "Juli", "Aug", "Sep", "Okt", "Nov", "Dez")
 # GitHub embeds SVGs as images. Their media query inherits the page's active color scheme.
 STYLE = """<style>
 text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif}
 .value{fill:#1f2328;font-weight:600;letter-spacing:-2px}
 .label{fill:#1f2328}.muted{fill:#57606a}
+.phase-outline{stroke:#7b9999;stroke-opacity:.6}.hatch{stroke:#658a8a;stroke-opacity:.45}
 rect{stroke:#1f2328;stroke-opacity:.065;stroke-width:1}
 .l0{fill:#e9edf1}.l1{fill:#b5e8df}.l2{fill:#6ac7b9}.l3{fill:#278f83}.l4{fill:#09655e}
 @media(prefers-color-scheme:dark){
 .value,.label{fill:#f0f6fc}.muted{fill:#a0aab5}
+.phase-outline{stroke:#678c8c;stroke-opacity:.7}.hatch{stroke:#719393;stroke-opacity:.42}
 rect{stroke:#f0f6fc;stroke-opacity:.07}
 .l0{fill:#1c232c}.l1{fill:#15595d}.l2{fill:#178480}.l3{fill:#40b9aa}.l4{fill:#a1f1d4}
 }
@@ -100,27 +107,45 @@ def label(x, y, value, size, kind="muted", **attrs):
     return f'<text x="{x}" y="{y}" font-size="{size}" class="{kind}" {style}>{value}</text>'
 
 
-def grid(days, data, x, y, pitch, side):
-    first = days[0]
-    origin = first - first.weekday() * DAY
+def grid(days, data, y, width, row_pitch, tracking_start):
+    origin = days[0] - days[0].weekday() * DAY
+    x = 30
+    columns = (days[-1] - origin).days // 7 + 1
+    pitch = (width - x) / columns
+    cell_width, cell_height = pitch - 3, row_pitch - 3
     rows = []
+    # A single hatched span represents the project phase, not a tally for individual days.
+    phase_days = [day for day in days if day < tracking_start]
+    if phase_days:
+        span = (phase_days[-1] - origin).days + 1
+        full_weeks, extra_days = divmod(span, 7)
+        for offset, weeks, weekdays in [(0, full_weeks, 7), (full_weeks, 1, extra_days)]:
+            if weeks and weekdays:
+                rows.append(f'<rect x="{x+offset*pitch:.2f}" y="{y}" width="{weeks*pitch-3:.2f}" '
+                            f'height="{weekdays*row_pitch-3}" rx="3" fill="url(#phase)" class="phase-outline">'
+                            '<title>Projektphase vor dem ersten GitHub-Beitrag · ohne Tageszählung</title></rect>')
     previous_label_x = -100
     for day in days:
         column = (day - origin).days // 7
-        cx, cy = x + column * pitch, y + day.weekday() * pitch
-        if (day.day == 1 or (day == first and day.day <= 18)) and cx - previous_label_x >= 31:
-            rows.append(label(cx, y - 9, MONTHS[day.month - 1], 12))
-            previous_label_x = cx
+        cx, cy = x + column * pitch, y + day.weekday() * row_pitch
+        if day.day == 1 or (day == days[0] and day.day <= 18):
+            label_x = min(cx, width - 12)
+            if label_x - previous_label_x >= 30:
+                align = "end" if label_x > width - 35 else "start"
+                rows.append(label(round(label_x, 2), y - 8, MONTHS[day.month - 1], 13, text_anchor=align))
+                previous_label_x = label_x
+        if day < tracking_start:
+            continue
         count, level = data[day]
         attributes = f'data-day="{day.isoformat()}" data-level="{level}"'
         detail = f"Aktivitätsstufe {level} von 4"
         if count is not None:
             attributes += f' data-count="{count}"'
             detail = f"{count} " + ("Beitrag" if count == 1 else "Beiträge")
-        rows.append(f'<rect {attributes} x="{cx}" y="{cy}" width="{side}" height="{side}" rx="2.5" class="l{level}">'
+        rows.append(f'<rect {attributes} x="{cx:.2f}" y="{cy}" width="{cell_width:.2f}" height="{cell_height}" rx="2" class="l{level}">'
                     f'<title>{short_date(day)} · {detail}</title></rect>')
     for offset, name in [(0, "Mo"), (3, "Do"), (6, "So")]:
-        rows.append(label(x - 8, y + offset * pitch + side - 1, name, 11, text_anchor="end"))
+        rows.append(label(x - 7, y + offset * row_pitch + cell_height - 1, name, 11, text_anchor="end"))
     return rows
 
 
@@ -138,27 +163,46 @@ def render(days, data, mobile=False, snapshot_total=None):
         weeks = len({day - day.weekday() * DAY for day in active_days})
         third_metric = (weeks, "Aktive Wochen")
         detail = f"{weeks} aktive Wochen. Tagesfarben aus dem GitHub-Profil."
-    width, height = (420, 334) if mobile else (1040, 252)
+    tracking_start = min([FIRST_CONFIRMED] + active_days)
+    visible_start = min(PROJECT_WEEK, tracking_start)
+    visible = [day for day in days if day >= visible_start]
+    if not visible:
+        visible = days
+    phase_visible = visible[0] < tracking_start
+    width = 420 if mobile else 1040
+    row_pitch = 14 if mobile else 17
+    origin = visible[0] - visible[0].weekday() * DAY
+    weeks_shown = (visible[-1] - origin).days // 7 + 1
+    bands = [visible]
+    if mobile and weeks_shown > 36:
+        split = origin + timedelta(weeks=(weeks_shown + 1) // 2)
+        bands = [[d for d in visible if d < split], [d for d in visible if d >= split]]
+    chart_y = (115 if mobile else 128) if phase_visible else (89 if mobile else 94)
+    band_height = 7 * row_pitch + 25
+    height = chart_y + (len(bands) - 1) * band_height + 7 * row_pitch + 23
     metric_x = [2, 145, 285] if mobile else [1, 248, 465]
     dates = f"{short_date(days[0])} – {short_date(days[-1])}"
     source = "snapshot" if snapshot_total is not None else "daily"
+    context = "Projektstart Ende April 2026. Die Schraffur zeigt die Phase ohne Tageszählung. " if phase_visible else ""
     parts = [
         f'<svg data-source="{source}" data-total="{total}" xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
         '<title id="title">GitHub-Aktivität von Patrick Bresnigg</title>',
-        f'<desc id="desc">{dates}. {number(total)} Beiträge, {active} aktive Tage. {detail}</desc>',
-        STYLE, "<g>",
+        f'<desc id="desc">{context}GitHub-Zählzeitraum {dates}. {number(total)} Beiträge, {active} aktive Tage. {detail}</desc>',
+        STYLE,
+        '<defs><pattern id="phase" width="9" height="9" patternUnits="userSpaceOnUse">'
+        '<path d="M-2 2L2 -2M0 9L9 0M7 11L11 7" class="hatch" fill="none" stroke-width="1"/></pattern></defs>',
+        "<g>",
     ]
     metric_y = 38 if mobile else 48
     for x, (value, name) in zip(metric_x, [(total, "GitHub-Beiträge"), (active, "Aktive Tage"), third_metric]):
         parts.append(label(x, metric_y, number(value), 43 if mobile else 53, "value"))
         parts.append(label(x, metric_y + 20, name, 15, "label"))
-    if mobile:
-        first_monday = days[0] - days[0].weekday() * DAY
-        split = first_monday + timedelta(weeks=27)
-        parts.extend(grid([day for day in days if day < split], data, 34, 89, 14, 11))
-        parts.extend(grid([day for day in days if day >= split], data, 34, 210, 14, 11))
-    else:
-        parts.extend(grid(days, data, 30, 94, 19, 15))
+    if phase_visible:
+        caption_y = 84 if mobile else 95
+        parts.append(f'<rect x="2" y="{caption_y-11}" width="18" height="11" rx="2" fill="url(#phase)" class="phase-outline"/>')
+        parts.append(label(28, caption_y, "Projektstart Ende April 2026 · ohne Tageszählung", 14))
+    for index, band in enumerate(bands):
+        parts.extend(grid(band, data, chart_y + index * band_height, width, row_pitch, tracking_start))
     footer_y = height - 4
     footnote = f"Stand {short_date(days[-1])}"
     if snapshot_total is None and peak:
@@ -231,7 +275,7 @@ def main():
         data = fetch_days()
         if any(day not in data for day in days):
             raise ValueError("GitHub has not yet returned the full date range; keeping existing charts")
-        previous = ROOT / "assets/contributions.svg"
+        previous = ROOT / "assets/usage.svg"
         try:
             validate_visibility(days, data, previous)
         except RestrictedVisibility as error:
@@ -243,7 +287,7 @@ def main():
                 with open(summary, "a", encoding="utf-8") as output:
                     output.write(f"### Bestehender Beitragskalender beibehalten\n\n{message}\n")
             return
-    for name, mobile in [("contributions.svg", False), ("contributions-mobile.svg", True)]:
+    for name, mobile in [("usage.svg", False), ("usage-mobile.svg", True)]:
         (ROOT / "assets" / name).write_text(render(days, data, mobile, snapshot_total), encoding="utf-8")
 
 

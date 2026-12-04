@@ -5,60 +5,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Drei Ansichten der originalen B.R.A.I.N. · Karte aus F.R.I.D.A.Y., aufgenommen mit Beispielnotizen."
+      content="Das dreidimensionale Gehirn aus F.R.I.D.A.Y. in seiner Originaldarstellung."
     />
-    <title>B.R.A.I.N. · Karte — Patrick Bresnigg</title>
-    <link rel="stylesheet" href="./karte.css" />
-    <script src="./karte.js" defer></script>
+    <title>B.R.A.I.N. — Patrick Bresnigg</title>
+    <link rel="stylesheet" href="./ansichten.css" />
+    <script src="./ansichten.js" defer></script>
   </head>
   <body>
     <main>
       <header>
         <div>
-          <h1>B.R.A.I.N. <span>· Karte</span></h1>
-          <p>F.R.I.D.A.Y.s Wissenskarte mit Beispielnotizen.</p>
+          <h1>B.R.A.I.N.</h1>
+          <p>Das Gehirn von F.R.I.D.A.Y.</p>
         </div>
         <a class="back" href="https://github.com/pbmediallc"
           >GitHub-Profil ↗</a
         >
       </header>
-      <nav aria-label="Ansicht wählen">
-        <a href="#uebersicht">Übersicht</a>
-        <a href="#umfeld">Projekte</a>
-        <a href="#detail">Team-Posteingang</a>
+      <nav aria-label="Perspektive wählen">
+        <a href="#seite">Seitenansicht</a>
+        <a href="#front">Vorderansicht</a>
+        <a href="#oben">Schräg von oben</a>
       </nav>
-      <section aria-label="Aufnahmen aus F.R.I.D.A.Y.">
-        <figure id="uebersicht">
-          <picture>
-            <source
-              media="(prefers-reduced-motion: no-preference)"
-              srcset="
-                https://raw.githubusercontent.com/pbmediallc/pbmediallc/main/assets/brain/wissenskarte.gif
-              "
-            />
-            <img
-              width="900"
-              height="631"
-              src="https://raw.githubusercontent.com/pbmediallc/pbmediallc/main/assets/brain/wissenskarte.png"
-              alt="Gesamtansicht der verknüpften Beispielnotizen im Originalrenderer von F.R.I.D.A.Y."
-            />
-          </picture>
-        </figure>
-        <figure id="umfeld">
+      <section aria-label="B.R.A.I.N. aus drei Perspektiven">
+        <figure id="seite">
           <img
-            width="900"
-            height="631"
-            src="./brain-umfeld.png"
-            alt="Der Bereich Projekte und seine verknüpften Beispielnotizen."
+            width="945"
+            height="578"
+            src="./gehirn-seite.png"
+            alt="Das leuchtende B.R.A.I.N. in der Seitenansicht mit Hirnrinde und Kleinhirn."
+          />
+        </figure>
+        <figure id="front">
+          <img
+            width="945"
+            height="578"
+            src="./gehirn-front.png"
+            alt="Das Gehirn von vorne mit seinen beiden Hemisphären."
             loading="lazy"
           />
         </figure>
-        <figure id="detail">
+        <figure id="oben">
           <img
-            width="900"
-            height="631"
-            src="./brain-detail.png"
-            alt="Die ausgewählte Beispielnotiz Team-Posteingang mit ihren hervorgehobenen Wikilinks."
+            width="945"
+            height="578"
+            src="./gehirn-oben.png"
+            alt="B.R.A.I.N. schräg von oben mit der Furche zwischen den Hemisphären."
             loading="lazy"
           />
         </figure>
