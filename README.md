@@ -1,4 +1,4 @@
-# Patrick Bresnigg
+[![Patrick Bresnigg · PB Media LLC · KI-Systeme und Automation](assets/patrick-bresnigg.png)](https://patrickbresnigg.com/)
 
 Ich baue F.R.I.D.A.Y. für Mac und iPhone. [patrickbresnigg.com ↗](https://patrickbresnigg.com/)
 
