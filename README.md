@@ -13,6 +13,6 @@ Ich baue F.R.I.D.A.Y. für Mac und iPhone. [patrickbresnigg.com ↗](https://pat
 </p>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/pbmediallc/pbmediallc/main/assets/activity-mobile.svg">
-  <img src="assets/activity.svg" width="1040" alt="GitHub-Beitragskalender von Patrick Bresnigg.">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/pbmediallc/pbmediallc/main/assets/contributions-mobile.svg">
+  <img src="assets/contributions.svg" width="1040" alt="GitHub-Beitragskalender von Patrick Bresnigg.">
 </picture>

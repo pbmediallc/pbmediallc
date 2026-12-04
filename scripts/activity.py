@@ -20,11 +20,11 @@ text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-
 .value{fill:#1f2328;font-weight:600;letter-spacing:-2px}
 .label{fill:#1f2328}.muted{fill:#57606a}
 rect{stroke:#1f2328;stroke-opacity:.065;stroke-width:1}
-.l0{fill:#e9edf1}.l1{fill:#a4eabd}.l2{fill:#56c88a}.l3{fill:#299763}.l4{fill:#146742}
+.l0{fill:#e9edf1}.l1{fill:#b5e8df}.l2{fill:#6ac7b9}.l3{fill:#278f83}.l4{fill:#09655e}
 @media(prefers-color-scheme:dark){
 .value,.label{fill:#f0f6fc}.muted{fill:#a0aab5}
 rect{stroke:#f0f6fc;stroke-opacity:.07}
-.l0{fill:#1c232c}.l1{fill:#154b38}.l2{fill:#177651}.l3{fill:#34a974}.l4{fill:#76daa0}
+.l0{fill:#1c232c}.l1{fill:#15595d}.l2{fill:#178480}.l3{fill:#40b9aa}.l4{fill:#a1f1d4}
 }
 </style>"""
 
@@ -231,7 +231,7 @@ def main():
         data = fetch_days()
         if any(day not in data for day in days):
             raise ValueError("GitHub has not yet returned the full date range; keeping existing charts")
-        previous = ROOT / "assets/activity.svg"
+        previous = ROOT / "assets/contributions.svg"
         try:
             validate_visibility(days, data, previous)
         except RestrictedVisibility as error:
@@ -243,7 +243,7 @@ def main():
                 with open(summary, "a", encoding="utf-8") as output:
                     output.write(f"### Bestehender Beitragskalender beibehalten\n\n{message}\n")
             return
-    for name, mobile in [("activity.svg", False), ("activity-mobile.svg", True)]:
+    for name, mobile in [("contributions.svg", False), ("contributions-mobile.svg", True)]:
         (ROOT / "assets" / name).write_text(render(days, data, mobile, snapshot_total), encoding="utf-8")
 
 
