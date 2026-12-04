@@ -6,128 +6,212 @@
       name="viewport"
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
-    <meta name="theme-color" content="#060c13" />
+    <meta name="theme-color" content="#050a11" />
     <meta
       name="description"
-      content="Finde eine Beispielerinnerung in F.R.I.D.A.Y.s anatomischem Wissensmodell und folge ihren Verweisen."
+      content="Erkunde F.R.I.D.A.Y.s Wissensbühne mit acht erfundenen Notizen."
     />
-    <title>B.R.A.I.N. · Eine Erinnerung finden</title>
+    <title>B.R.A.I.N. · Wissensbühne</title>
     <link rel="stylesheet" href="./oberflaeche.css" />
-    <link rel="preload" href="./feld/00.webp" as="image" />
+    <link rel="preload" as="image" href="./feld/00.webp" />
   </head>
   <body>
-    <div class="app">
-      <header class="top">
-        <div>
-          <a
-            class="eyebrow wordmark"
-            href="https://github.com/pbmediallc"
-            aria-label="Zurück zum GitHub-Profil"
-            >F.R.I.D.A.Y.</a
-          >
+    <div class="welt" aria-hidden="true"></div>
+    <div class="app" id="buehne">
+      <header class="kopf">
+        <a
+          class="absender"
+          href="https://github.com/pbmediallc"
+          aria-label="Zurück zum GitHub-Profil"
+          ><i class="emblem"></i
+          ><span><b>F.R.I.D.A.Y.</b><small>B.R.A.I.N.</small></span></a
+        >
+        <div class="titel">
           <h1>B.R.A.I.N.</h1>
+          <p id="statistik">Wissensbühne</p>
         </div>
-        <span class="demo"><i></i> Beispieldaten</span>
+        <div class="status"><i></i>Beispieldaten</div>
       </header>
-      <main>
-        <form id="suche" role="search" autocomplete="off">
-          <label for="eingabe" class="sr">Im B.R.A.I.N. suchen</label
-          ><svg aria-hidden="true" viewBox="0 0 24 24">
-            <circle cx="10.7" cy="10.7" r="6.5" />
-            <path d="m16 16 5 5" /></svg
-          ><input
-            type="search"
-            id="eingabe"
-            placeholder="Im B.R.A.I.N. suchen …"
-            spellcheck="false"
-            aria-controls="treffer"
-          /><button
-            type="button"
-            class="leeren"
-            hidden
-            aria-label="Suche leeren"
-          >
-            ×</button
-          ><kbd>/</kbd>
-        </form>
-        <div class="arbeitsraum">
-          <section class="archiv panel" aria-label="Erinnerungen">
-            <header class="panelkopf">
-              <h2>Notizen</h2>
-              <span id="anzahl" class="counter"></span>
-            </header>
-            <div id="treffer"></div>
-            <p class="empty" id="leer" hidden>Keine passende Notiz gefunden.</p>
-          </section>
-          <section class="anatomie panel" aria-labelledby="feld-titel">
-            <header class="panelkopf">
-              <h2 id="feld-titel">Wissensfeld</h2>
-              <span id="feldstatus" class="status">Originalmodell</span>
-            </header>
-            <div class="feldwrap">
-              <div
-                class="feld"
-                id="feld"
-                aria-label="Drehbares anatomisches Gehirn mit anklickbaren Erinnerungen"
-              >
-                <img
-                  id="hirn"
-                  src="./feld/00.webp"
-                  alt="F.R.I.D.A.Y.s anatomisches Gehirn mit den Beispielnotizen"
-                  width="600"
-                  height="390"
-                  draggable="false"
-                /><svg
-                  id="verbindungen"
-                  aria-hidden="true"
-                  viewBox="0 0 600 390"
-                  preserveAspectRatio="none"
-                ></svg>
-                <div id="punkte"></div>
-              </div>
+      <main class="arbeitsraum">
+        <aside class="navigator glas" aria-label="Navigator">
+          <div class="navintro">
+            <h2>Navigator</h2>
+            <span class="index-art">Wissensindex</span>
+          </div>
+          <form id="suche" role="search">
+            <label class="sr" for="eingabe">Im B.R.A.I.N. suchen</label
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.7" cy="10.7" r="6.5" />
+              <path d="m16 16 5 5" /></svg
+            ><input
+              type="search"
+              id="eingabe"
+              placeholder="Im B.R.A.I.N. suchen …"
+              aria-controls="treffer"
+              autocomplete="off"
+              spellcheck="false"
+            /><button
+              type="button"
+              class="leeren"
+              aria-label="Suche leeren"
+              hidden
+            >
+              ×</button
+            ><kbd>/</kbd>
+          </form>
+          <div class="modi" aria-label="Ansichtsmodus">
+            <button data-modus="alles" aria-pressed="true">Alles</button
+            ><button data-modus="fluss" aria-pressed="false">Fluss</button
+            ><button data-modus="struktur" aria-pressed="false">Struktur</button
+            ><button data-modus="waisen" aria-pressed="false">Waisen</button>
+          </div>
+          <div id="resultate" hidden>
+            <div class="gruppenkopf">
+              <h3>Notizen</h3>
+              <span id="anzahl"></span>
             </div>
-            <footer class="feld-fuss">
-              <span
-                ><i class="punktlegende"></i
-                ><span id="fokuslegende">Geöffnete Notiz</span></span
+            <div id="treffer"></div>
+            <p class="leer" id="leer" hidden>Keine passende Notiz gefunden.</p>
+          </div>
+          <div class="regionen">
+            <div class="gruppenkopf">
+              <h3>Hirnlappen</h3>
+              <button id="region-aus" type="button" hidden>Alle zeigen</button>
+            </div>
+            <div id="regionen"></div>
+          </div>
+          <div class="navende">
+            <button type="button" id="alle-notizen" aria-expanded="false">
+              <span class="netz-icon" aria-hidden="true">⌘</span
+              ><span
+                ><b>Notizen durchsuchen</b
+                ><small>Gesamten Index öffnen</small></span
+              ><i>→</i>
+            </button>
+          </div>
+        </aside>
+        <section class="szene" aria-label="Anatomisches Wissensfeld">
+          <div class="bildraum">
+            <div
+              class="feld"
+              id="feld"
+              aria-label="Drehbares anatomisches Gehirn mit anklickbaren Erinnerungen"
+            >
+              <img
+                id="hirn"
+                src="./feld/00.webp"
+                width="600"
+                height="390"
+                draggable="false"
+                alt="Das anatomische Originalgehirn von F.R.I.D.A.Y. mit verbundenen Beispielnotizen"
+              /><svg
+                id="verbindungen"
+                viewBox="0 0 600 390"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              ></svg>
+              <div id="punkte"></div>
+            </div>
+            <svg id="fuehrung" aria-hidden="true"></svg>
+            <div id="schilder"></div>
+          </div>
+          <div class="szene-unten">
+            <span id="feldstatus">Originalmodell</span>
+            <div class="werkzeuge">
+              <button
+                type="button"
+                id="erkunden"
+                aria-pressed="false"
+                title="Seitenleisten ein- und ausblenden"
               >
-              <div class="drehen">
+                ◎ <span>Erkunden</span>
+              </button>
+              <div class="kamera">
                 <button
-                  type="button"
                   id="links"
+                  type="button"
                   aria-label="Gehirn nach links drehen"
                 >
-                  ←</button
-                ><span>Ziehen zum Drehen</span
+                  ↶</button
+                ><button type="button" id="kleiner" aria-label="Herauszoomen">
+                  −</button
                 ><button
                   type="button"
+                  id="mitte"
+                  aria-label="Ansicht zentrieren"
+                >
+                  ⊙</button
+                ><button type="button" id="groesser" aria-label="Hineinzoomen">
+                  +</button
+                ><button
                   id="rechts"
+                  type="button"
                   aria-label="Gehirn nach rechts drehen"
                 >
-                  →
+                  ↷
                 </button>
               </div>
-            </footer>
-          </section>
-          <section
-            id="inspektor"
-            class="inspektor panel"
-            aria-labelledby="notiz-titel"
-            tabindex="-1"
+            </div>
+            <span id="fokuslegende">Ziehen zum Drehen</span>
+          </div>
+        </section>
+        <section
+          class="inspektor glas"
+          id="inspektor"
+          aria-label="Notizinspektor"
+          tabindex="-1"
+        >
+          <button
+            type="button"
+            class="blattgriff"
+            id="blattgriff"
+            aria-expanded="false"
+            aria-controls="inhalt"
           >
-            <div id="inhalt"></div>
-          </section>
-        </div>
-        <p class="unterschrift">
-          Beispielnotizen aus dem Hörprojekt „Klangpfad im Stadtgarten“ und aus
-          ECHOs Gespräch mit Studio Nord.
-        </p>
-        <p id="meldung" class="sr" role="status" aria-live="polite"></p>
+            <i></i><span>Inspektor</span><b>⌃</b>
+          </button>
+          <div class="insp-leiste">
+            <span>Inspektor</span
+            ><button
+              id="abwahl"
+              type="button"
+              hidden
+              aria-label="Zur Übersicht"
+            >
+              ×
+            </button>
+          </div>
+          <div id="inhalt"></div>
+        </section>
+        <section class="zeitleiste glas" aria-label="Zeitleiste">
+          <div class="zeitkopf">
+            <h2>Zeitleiste</h2>
+            <small>September 2026</small>
+          </div>
+          <div id="zeitliste"></div>
+        </section>
       </main>
+      <p id="meldung" class="sr" role="status" aria-live="polite"></p>
     </div>
+    <dialog id="original" aria-labelledby="original-titel">
+      <div class="original-kopf">
+        <h2 id="original-titel">Originalaufnahme · Beispieldaten</h2>
+        <form method="dialog">
+          <button aria-label="Originalaufnahme schließen">×</button>
+        </form>
+      </div>
+      <picture
+        ><source
+          media="(max-width: 760px)"
+          srcset="./original-buehne-mobil.webp" />
+        <img
+          src="./original-buehne.webp"
+          loading="lazy"
+          alt="Die vollständige originale B.R.A.I.N.-Oberfläche mit Navigator, anatomischem Gehirn, Inspektor und Zeitleiste."
+      /></picture>
+    </dialog>
     <noscript
-      >Zum Suchen und Öffnen der Beispielnotizen bitte JavaScript
-      aktivieren.</noscript
+      >Zum Bedienen der Wissensbühne bitte JavaScript aktivieren.</noscript
     >
     <script defer src="./anwendung.js"></script>
   </body>
