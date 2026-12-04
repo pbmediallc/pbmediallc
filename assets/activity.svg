@@ -1,0 +1,406 @@
+<svg data-source="snapshot" data-total="5850" xmlns="http://www.w3.org/2000/svg" width="1040" height="342" viewBox="0 0 1040 342" role="img" aria-labelledby="title desc">
+<title id="title">GitHub-Aktivität von Patrick Bresnigg</title>
+<desc id="desc">5. Dez 2025 – 4. Dez 2026. 5.850 Beiträge, 149 aktive Tage. 24 aktive Wochen. Tagesfarben aus dem GitHub-Profil.</desc>
+<defs><linearGradient id="surface" x2="1" y2="0.45" gradientUnits="objectBoundingBox"><stop stop-color="#0b1d23"/><stop offset="1" stop-color="#0b2629"/></linearGradient></defs>
+<rect width="1040" height="342" rx="15" fill="url(#surface)"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<text x="28" y="34" font-size="13" fill="#93e4d5" font-weight="700" letter-spacing="1.8">GITHUB-AKTIVITÄT</text>
+<text x="1012" y="34" font-size="13" fill="#bdd3d0" text-anchor="end">5. Dez 2025 – 4. Dez 2026</text>
+<text x="28" y="109" font-size="65" fill="#98efcf" font-weight="600" letter-spacing="-2">5.850</text>
+<text x="28" y="132" font-size="15" fill="#d3e4e0" >Beiträge</text>
+<text x="288" y="109" font-size="65" fill="#f0f6ef" font-weight="600" letter-spacing="-2">149</text>
+<text x="288" y="132" font-size="15" fill="#d3e4e0" >Aktive Tage</text>
+<text x="524" y="109" font-size="65" fill="#f0f6ef" font-weight="600" letter-spacing="-2">24</text>
+<text x="524" y="132" font-size="15" fill="#d3e4e0" >Aktive Wochen</text>
+<path d="M28 155H1012" stroke="#305055"/>
+<text x="62" y="184" font-size="11" fill="#adccca" >Dez</text>
+<rect data-day="2025-12-05" data-level="0" x="62" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>5. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-06" data-level="0" x="62" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>6. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-07" data-level="0" x="62" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>7. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-08" data-level="0" x="79" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>8. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-09" data-level="0" x="79" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>9. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-10" data-level="0" x="79" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>10. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-11" data-level="0" x="79" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>11. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-12" data-level="0" x="79" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>12. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-13" data-level="0" x="79" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>13. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-14" data-level="0" x="79" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>14. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-15" data-level="0" x="96" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>15. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-16" data-level="0" x="96" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>16. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-17" data-level="0" x="96" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>17. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-18" data-level="0" x="96" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>18. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-19" data-level="0" x="96" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>19. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-20" data-level="0" x="96" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>20. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-21" data-level="0" x="96" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>21. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-22" data-level="0" x="113" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>22. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-23" data-level="0" x="113" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>23. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-24" data-level="0" x="113" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>24. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-25" data-level="0" x="113" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>25. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-26" data-level="0" x="113" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>26. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-27" data-level="0" x="113" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>27. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-28" data-level="0" x="113" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>28. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-29" data-level="0" x="130" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>29. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-30" data-level="0" x="130" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>30. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2025-12-31" data-level="0" x="130" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>31. Dez 2025 · Aktivitätsstufe 0 von 4</title></rect>
+<text x="130" y="184" font-size="11" fill="#adccca" >Jan</text>
+<rect data-day="2026-01-01" data-level="0" x="130" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>1. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-02" data-level="0" x="130" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>2. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-03" data-level="0" x="130" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>3. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-04" data-level="0" x="130" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>4. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-05" data-level="0" x="147" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>5. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-06" data-level="0" x="147" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>6. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-07" data-level="0" x="147" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>7. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-08" data-level="0" x="147" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>8. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-09" data-level="0" x="147" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>9. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-10" data-level="0" x="147" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>10. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-11" data-level="0" x="147" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>11. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-12" data-level="0" x="164" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>12. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-13" data-level="0" x="164" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>13. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-14" data-level="0" x="164" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>14. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-15" data-level="0" x="164" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>15. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-16" data-level="0" x="164" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>16. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-17" data-level="0" x="164" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>17. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-18" data-level="0" x="164" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>18. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-19" data-level="0" x="181" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>19. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-20" data-level="0" x="181" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>20. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-21" data-level="0" x="181" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>21. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-22" data-level="0" x="181" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>22. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-23" data-level="0" x="181" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>23. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-24" data-level="0" x="181" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>24. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-25" data-level="0" x="181" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>25. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-26" data-level="0" x="198" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>26. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-27" data-level="0" x="198" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>27. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-28" data-level="0" x="198" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>28. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-29" data-level="0" x="198" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>29. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-30" data-level="0" x="198" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>30. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-01-31" data-level="0" x="198" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>31. Jan 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<text x="198" y="184" font-size="11" fill="#adccca" >Feb</text>
+<rect data-day="2026-02-01" data-level="0" x="198" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>1. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-02" data-level="0" x="215" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>2. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-03" data-level="0" x="215" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>3. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-04" data-level="0" x="215" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>4. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-05" data-level="0" x="215" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>5. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-06" data-level="0" x="215" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>6. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-07" data-level="0" x="215" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>7. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-08" data-level="0" x="215" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>8. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-09" data-level="0" x="232" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>9. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-10" data-level="0" x="232" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>10. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-11" data-level="0" x="232" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>11. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-12" data-level="0" x="232" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>12. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-13" data-level="0" x="232" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>13. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-14" data-level="0" x="232" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>14. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-15" data-level="0" x="232" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>15. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-16" data-level="0" x="249" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>16. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-17" data-level="0" x="249" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>17. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-18" data-level="0" x="249" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>18. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-19" data-level="0" x="249" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>19. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-20" data-level="0" x="249" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>20. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-21" data-level="0" x="249" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>21. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-22" data-level="0" x="249" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>22. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-23" data-level="0" x="266" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>23. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-24" data-level="0" x="266" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>24. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-25" data-level="0" x="266" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>25. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-26" data-level="0" x="266" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>26. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-27" data-level="0" x="266" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>27. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-02-28" data-level="0" x="266" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>28. Feb 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<text x="266" y="184" font-size="11" fill="#adccca" >Mär</text>
+<rect data-day="2026-03-01" data-level="0" x="266" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>1. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-02" data-level="0" x="283" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>2. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-03" data-level="0" x="283" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>3. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-04" data-level="0" x="283" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>4. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-05" data-level="0" x="283" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>5. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-06" data-level="0" x="283" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>6. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-07" data-level="0" x="283" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>7. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-08" data-level="0" x="283" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>8. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-09" data-level="0" x="300" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>9. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-10" data-level="0" x="300" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>10. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-11" data-level="0" x="300" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>11. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-12" data-level="0" x="300" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>12. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-13" data-level="0" x="300" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>13. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-14" data-level="0" x="300" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>14. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-15" data-level="0" x="300" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>15. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-16" data-level="0" x="317" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>16. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-17" data-level="0" x="317" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>17. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-18" data-level="0" x="317" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>18. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-19" data-level="0" x="317" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>19. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-20" data-level="0" x="317" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>20. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-21" data-level="0" x="317" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>21. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-22" data-level="0" x="317" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>22. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-23" data-level="0" x="334" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>23. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-24" data-level="0" x="334" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>24. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-25" data-level="0" x="334" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>25. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-26" data-level="0" x="334" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>26. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-27" data-level="0" x="334" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>27. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-28" data-level="0" x="334" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>28. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-29" data-level="0" x="334" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>29. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-30" data-level="0" x="351" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>30. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-03-31" data-level="0" x="351" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>31. Mär 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<text x="351" y="184" font-size="11" fill="#adccca" >Apr</text>
+<rect data-day="2026-04-01" data-level="0" x="351" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>1. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-02" data-level="0" x="351" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>2. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-03" data-level="0" x="351" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>3. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-04" data-level="0" x="351" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>4. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-05" data-level="0" x="351" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>5. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-06" data-level="0" x="368" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>6. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-07" data-level="0" x="368" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>7. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-08" data-level="0" x="368" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>8. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-09" data-level="0" x="368" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>9. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-10" data-level="0" x="368" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>10. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-11" data-level="0" x="368" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>11. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-12" data-level="0" x="368" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>12. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-13" data-level="0" x="385" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>13. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-14" data-level="0" x="385" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>14. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-15" data-level="0" x="385" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>15. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-16" data-level="0" x="385" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>16. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-17" data-level="0" x="385" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>17. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-18" data-level="0" x="385" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>18. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-19" data-level="0" x="385" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>19. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-20" data-level="0" x="402" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>20. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-21" data-level="0" x="402" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>21. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-22" data-level="0" x="402" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>22. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-23" data-level="0" x="402" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>23. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-24" data-level="0" x="402" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>24. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-25" data-level="0" x="402" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>25. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-26" data-level="0" x="402" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>26. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-27" data-level="0" x="419" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>27. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-28" data-level="0" x="419" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>28. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-29" data-level="0" x="419" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>29. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-04-30" data-level="0" x="419" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>30. Apr 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<text x="419" y="184" font-size="11" fill="#adccca" >Mai</text>
+<rect data-day="2026-05-01" data-level="0" x="419" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>1. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-02" data-level="0" x="419" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>2. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-03" data-level="0" x="419" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>3. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-04" data-level="0" x="436" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>4. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-05" data-level="0" x="436" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>5. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-06" data-level="0" x="436" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>6. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-07" data-level="0" x="436" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>7. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-08" data-level="0" x="436" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>8. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-09" data-level="0" x="436" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>9. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-10" data-level="0" x="436" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>10. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-11" data-level="0" x="453" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>11. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-12" data-level="0" x="453" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>12. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-13" data-level="0" x="453" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>13. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-14" data-level="0" x="453" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>14. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-15" data-level="0" x="453" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>15. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-16" data-level="0" x="453" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>16. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-17" data-level="0" x="453" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>17. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-18" data-level="0" x="470" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>18. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-19" data-level="0" x="470" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>19. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-20" data-level="0" x="470" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>20. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-21" data-level="0" x="470" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>21. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-22" data-level="0" x="470" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>22. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-23" data-level="0" x="470" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>23. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-24" data-level="0" x="470" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>24. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-25" data-level="0" x="487" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>25. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-26" data-level="0" x="487" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>26. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-27" data-level="0" x="487" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>27. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-28" data-level="0" x="487" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>28. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-29" data-level="0" x="487" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>29. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-30" data-level="0" x="487" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>30. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-05-31" data-level="0" x="487" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>31. Mai 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<text x="504" y="184" font-size="11" fill="#adccca" >Jun</text>
+<rect data-day="2026-06-01" data-level="0" x="504" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>1. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-02" data-level="0" x="504" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>2. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-03" data-level="0" x="504" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>3. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-04" data-level="0" x="504" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>4. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-05" data-level="0" x="504" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>5. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-06" data-level="0" x="504" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>6. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-07" data-level="0" x="504" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>7. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-08" data-level="0" x="521" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>8. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-09" data-level="0" x="521" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>9. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-10" data-level="0" x="521" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>10. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-11" data-level="0" x="521" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>11. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-12" data-level="0" x="521" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>12. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-13" data-level="0" x="521" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>13. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-14" data-level="0" x="521" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>14. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-15" data-level="0" x="538" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>15. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-16" data-level="0" x="538" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>16. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-17" data-level="0" x="538" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>17. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-18" data-level="0" x="538" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>18. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-19" data-level="0" x="538" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>19. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-20" data-level="0" x="538" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>20. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-21" data-level="0" x="538" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>21. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-22" data-level="1" x="555" y="193" width="14" height="14" rx="2" fill="#15595d"><title>22. Jun 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-06-23" data-level="1" x="555" y="210" width="14" height="14" rx="2" fill="#15595d"><title>23. Jun 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-06-24" data-level="1" x="555" y="227" width="14" height="14" rx="2" fill="#15595d"><title>24. Jun 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-06-25" data-level="0" x="555" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>25. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-26" data-level="0" x="555" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>26. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-27" data-level="0" x="555" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>27. Jun 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-06-28" data-level="1" x="555" y="295" width="14" height="14" rx="2" fill="#15595d"><title>28. Jun 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-06-29" data-level="2" x="572" y="193" width="14" height="14" rx="2" fill="#178480"><title>29. Jun 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-06-30" data-level="2" x="572" y="210" width="14" height="14" rx="2" fill="#178480"><title>30. Jun 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<text x="572" y="184" font-size="11" fill="#adccca" >Jul</text>
+<rect data-day="2026-07-01" data-level="1" x="572" y="227" width="14" height="14" rx="2" fill="#15595d"><title>1. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-02" data-level="2" x="572" y="244" width="14" height="14" rx="2" fill="#178480"><title>2. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-03" data-level="2" x="572" y="261" width="14" height="14" rx="2" fill="#178480"><title>3. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-04" data-level="2" x="572" y="278" width="14" height="14" rx="2" fill="#178480"><title>4. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-05" data-level="3" x="572" y="295" width="14" height="14" rx="2" fill="#40b9aa"><title>5. Jul 2026 · Aktivitätsstufe 3 von 4</title></rect>
+<rect data-day="2026-07-06" data-level="2" x="589" y="193" width="14" height="14" rx="2" fill="#178480"><title>6. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-07" data-level="3" x="589" y="210" width="14" height="14" rx="2" fill="#40b9aa"><title>7. Jul 2026 · Aktivitätsstufe 3 von 4</title></rect>
+<rect data-day="2026-07-08" data-level="2" x="589" y="227" width="14" height="14" rx="2" fill="#178480"><title>8. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-09" data-level="2" x="589" y="244" width="14" height="14" rx="2" fill="#178480"><title>9. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-10" data-level="2" x="589" y="261" width="14" height="14" rx="2" fill="#178480"><title>10. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-11" data-level="1" x="589" y="278" width="14" height="14" rx="2" fill="#15595d"><title>11. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-12" data-level="1" x="589" y="295" width="14" height="14" rx="2" fill="#15595d"><title>12. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-13" data-level="2" x="606" y="193" width="14" height="14" rx="2" fill="#178480"><title>13. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-14" data-level="1" x="606" y="210" width="14" height="14" rx="2" fill="#15595d"><title>14. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-15" data-level="1" x="606" y="227" width="14" height="14" rx="2" fill="#15595d"><title>15. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-16" data-level="1" x="606" y="244" width="14" height="14" rx="2" fill="#15595d"><title>16. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-17" data-level="1" x="606" y="261" width="14" height="14" rx="2" fill="#15595d"><title>17. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-18" data-level="1" x="606" y="278" width="14" height="14" rx="2" fill="#15595d"><title>18. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-19" data-level="1" x="606" y="295" width="14" height="14" rx="2" fill="#15595d"><title>19. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-20" data-level="1" x="623" y="193" width="14" height="14" rx="2" fill="#15595d"><title>20. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-21" data-level="1" x="623" y="210" width="14" height="14" rx="2" fill="#15595d"><title>21. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-22" data-level="1" x="623" y="227" width="14" height="14" rx="2" fill="#15595d"><title>22. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-23" data-level="1" x="623" y="244" width="14" height="14" rx="2" fill="#15595d"><title>23. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-24" data-level="1" x="623" y="261" width="14" height="14" rx="2" fill="#15595d"><title>24. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-25" data-level="1" x="623" y="278" width="14" height="14" rx="2" fill="#15595d"><title>25. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-26" data-level="2" x="623" y="295" width="14" height="14" rx="2" fill="#178480"><title>26. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-27" data-level="2" x="640" y="193" width="14" height="14" rx="2" fill="#178480"><title>27. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-28" data-level="2" x="640" y="210" width="14" height="14" rx="2" fill="#178480"><title>28. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-29" data-level="1" x="640" y="227" width="14" height="14" rx="2" fill="#15595d"><title>29. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-07-30" data-level="2" x="640" y="244" width="14" height="14" rx="2" fill="#178480"><title>30. Jul 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-07-31" data-level="1" x="640" y="261" width="14" height="14" rx="2" fill="#15595d"><title>31. Jul 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<text x="640" y="184" font-size="11" fill="#adccca" >Aug</text>
+<rect data-day="2026-08-01" data-level="1" x="640" y="278" width="14" height="14" rx="2" fill="#15595d"><title>1. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-02" data-level="1" x="640" y="295" width="14" height="14" rx="2" fill="#15595d"><title>2. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-03" data-level="1" x="657" y="193" width="14" height="14" rx="2" fill="#15595d"><title>3. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-04" data-level="1" x="657" y="210" width="14" height="14" rx="2" fill="#15595d"><title>4. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-05" data-level="1" x="657" y="227" width="14" height="14" rx="2" fill="#15595d"><title>5. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-06" data-level="1" x="657" y="244" width="14" height="14" rx="2" fill="#15595d"><title>6. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-07" data-level="1" x="657" y="261" width="14" height="14" rx="2" fill="#15595d"><title>7. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-08" data-level="0" x="657" y="278" width="14" height="14" rx="2" fill="#1b3339"><title>8. Aug 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-08-09" data-level="1" x="657" y="295" width="14" height="14" rx="2" fill="#15595d"><title>9. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-10" data-level="1" x="674" y="193" width="14" height="14" rx="2" fill="#15595d"><title>10. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-11" data-level="1" x="674" y="210" width="14" height="14" rx="2" fill="#15595d"><title>11. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-12" data-level="1" x="674" y="227" width="14" height="14" rx="2" fill="#15595d"><title>12. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-13" data-level="1" x="674" y="244" width="14" height="14" rx="2" fill="#15595d"><title>13. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-14" data-level="1" x="674" y="261" width="14" height="14" rx="2" fill="#15595d"><title>14. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-15" data-level="2" x="674" y="278" width="14" height="14" rx="2" fill="#178480"><title>15. Aug 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-08-16" data-level="1" x="674" y="295" width="14" height="14" rx="2" fill="#15595d"><title>16. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-17" data-level="0" x="691" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>17. Aug 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-08-18" data-level="3" x="691" y="210" width="14" height="14" rx="2" fill="#40b9aa"><title>18. Aug 2026 · Aktivitätsstufe 3 von 4</title></rect>
+<rect data-day="2026-08-19" data-level="2" x="691" y="227" width="14" height="14" rx="2" fill="#178480"><title>19. Aug 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-08-20" data-level="1" x="691" y="244" width="14" height="14" rx="2" fill="#15595d"><title>20. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-21" data-level="1" x="691" y="261" width="14" height="14" rx="2" fill="#15595d"><title>21. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-22" data-level="1" x="691" y="278" width="14" height="14" rx="2" fill="#15595d"><title>22. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-23" data-level="1" x="691" y="295" width="14" height="14" rx="2" fill="#15595d"><title>23. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-24" data-level="1" x="708" y="193" width="14" height="14" rx="2" fill="#15595d"><title>24. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-25" data-level="1" x="708" y="210" width="14" height="14" rx="2" fill="#15595d"><title>25. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-26" data-level="1" x="708" y="227" width="14" height="14" rx="2" fill="#15595d"><title>26. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-27" data-level="1" x="708" y="244" width="14" height="14" rx="2" fill="#15595d"><title>27. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-28" data-level="1" x="708" y="261" width="14" height="14" rx="2" fill="#15595d"><title>28. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-29" data-level="1" x="708" y="278" width="14" height="14" rx="2" fill="#15595d"><title>29. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-30" data-level="1" x="708" y="295" width="14" height="14" rx="2" fill="#15595d"><title>30. Aug 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-08-31" data-level="2" x="725" y="193" width="14" height="14" rx="2" fill="#178480"><title>31. Aug 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<text x="725" y="184" font-size="11" fill="#adccca" >Sep</text>
+<rect data-day="2026-09-01" data-level="1" x="725" y="210" width="14" height="14" rx="2" fill="#15595d"><title>1. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-02" data-level="3" x="725" y="227" width="14" height="14" rx="2" fill="#40b9aa"><title>2. Sep 2026 · Aktivitätsstufe 3 von 4</title></rect>
+<rect data-day="2026-09-03" data-level="1" x="725" y="244" width="14" height="14" rx="2" fill="#15595d"><title>3. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-04" data-level="1" x="725" y="261" width="14" height="14" rx="2" fill="#15595d"><title>4. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-05" data-level="2" x="725" y="278" width="14" height="14" rx="2" fill="#178480"><title>5. Sep 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-09-06" data-level="1" x="725" y="295" width="14" height="14" rx="2" fill="#15595d"><title>6. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-07" data-level="2" x="742" y="193" width="14" height="14" rx="2" fill="#178480"><title>7. Sep 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-09-08" data-level="2" x="742" y="210" width="14" height="14" rx="2" fill="#178480"><title>8. Sep 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-09-09" data-level="1" x="742" y="227" width="14" height="14" rx="2" fill="#15595d"><title>9. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-10" data-level="1" x="742" y="244" width="14" height="14" rx="2" fill="#15595d"><title>10. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-11" data-level="0" x="742" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>11. Sep 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-09-12" data-level="2" x="742" y="278" width="14" height="14" rx="2" fill="#178480"><title>12. Sep 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-09-13" data-level="1" x="742" y="295" width="14" height="14" rx="2" fill="#15595d"><title>13. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-14" data-level="1" x="759" y="193" width="14" height="14" rx="2" fill="#15595d"><title>14. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-15" data-level="1" x="759" y="210" width="14" height="14" rx="2" fill="#15595d"><title>15. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-16" data-level="0" x="759" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>16. Sep 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-09-17" data-level="0" x="759" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>17. Sep 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-09-18" data-level="0" x="759" y="261" width="14" height="14" rx="2" fill="#1b3339"><title>18. Sep 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-09-19" data-level="1" x="759" y="278" width="14" height="14" rx="2" fill="#15595d"><title>19. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-20" data-level="0" x="759" y="295" width="14" height="14" rx="2" fill="#1b3339"><title>20. Sep 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-09-21" data-level="0" x="776" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>21. Sep 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-09-22" data-level="0" x="776" y="210" width="14" height="14" rx="2" fill="#1b3339"><title>22. Sep 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-09-23" data-level="0" x="776" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>23. Sep 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-09-24" data-level="0" x="776" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>24. Sep 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-09-25" data-level="1" x="776" y="261" width="14" height="14" rx="2" fill="#15595d"><title>25. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-26" data-level="1" x="776" y="278" width="14" height="14" rx="2" fill="#15595d"><title>26. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-09-27" data-level="4" x="776" y="295" width="14" height="14" rx="2" fill="#a1f1d4"><title>27. Sep 2026 · Aktivitätsstufe 4 von 4</title></rect>
+<rect data-day="2026-09-28" data-level="2" x="793" y="193" width="14" height="14" rx="2" fill="#178480"><title>28. Sep 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-09-29" data-level="2" x="793" y="210" width="14" height="14" rx="2" fill="#178480"><title>29. Sep 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-09-30" data-level="1" x="793" y="227" width="14" height="14" rx="2" fill="#15595d"><title>30. Sep 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<text x="793" y="184" font-size="11" fill="#adccca" >Okt</text>
+<rect data-day="2026-10-01" data-level="1" x="793" y="244" width="14" height="14" rx="2" fill="#15595d"><title>1. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-02" data-level="1" x="793" y="261" width="14" height="14" rx="2" fill="#15595d"><title>2. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-03" data-level="1" x="793" y="278" width="14" height="14" rx="2" fill="#15595d"><title>3. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-04" data-level="1" x="793" y="295" width="14" height="14" rx="2" fill="#15595d"><title>4. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-05" data-level="1" x="810" y="193" width="14" height="14" rx="2" fill="#15595d"><title>5. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-06" data-level="1" x="810" y="210" width="14" height="14" rx="2" fill="#15595d"><title>6. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-07" data-level="1" x="810" y="227" width="14" height="14" rx="2" fill="#15595d"><title>7. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-08" data-level="1" x="810" y="244" width="14" height="14" rx="2" fill="#15595d"><title>8. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-09" data-level="1" x="810" y="261" width="14" height="14" rx="2" fill="#15595d"><title>9. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-10" data-level="1" x="810" y="278" width="14" height="14" rx="2" fill="#15595d"><title>10. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-11" data-level="1" x="810" y="295" width="14" height="14" rx="2" fill="#15595d"><title>11. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-12" data-level="1" x="827" y="193" width="14" height="14" rx="2" fill="#15595d"><title>12. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-13" data-level="1" x="827" y="210" width="14" height="14" rx="2" fill="#15595d"><title>13. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-14" data-level="1" x="827" y="227" width="14" height="14" rx="2" fill="#15595d"><title>14. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-15" data-level="1" x="827" y="244" width="14" height="14" rx="2" fill="#15595d"><title>15. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-16" data-level="4" x="827" y="261" width="14" height="14" rx="2" fill="#a1f1d4"><title>16. Okt 2026 · Aktivitätsstufe 4 von 4</title></rect>
+<rect data-day="2026-10-17" data-level="1" x="827" y="278" width="14" height="14" rx="2" fill="#15595d"><title>17. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-18" data-level="2" x="827" y="295" width="14" height="14" rx="2" fill="#178480"><title>18. Okt 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-10-19" data-level="2" x="844" y="193" width="14" height="14" rx="2" fill="#178480"><title>19. Okt 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-10-20" data-level="1" x="844" y="210" width="14" height="14" rx="2" fill="#15595d"><title>20. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-21" data-level="2" x="844" y="227" width="14" height="14" rx="2" fill="#178480"><title>21. Okt 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-10-22" data-level="1" x="844" y="244" width="14" height="14" rx="2" fill="#15595d"><title>22. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-23" data-level="1" x="844" y="261" width="14" height="14" rx="2" fill="#15595d"><title>23. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-24" data-level="1" x="844" y="278" width="14" height="14" rx="2" fill="#15595d"><title>24. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-25" data-level="1" x="844" y="295" width="14" height="14" rx="2" fill="#15595d"><title>25. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-26" data-level="1" x="861" y="193" width="14" height="14" rx="2" fill="#15595d"><title>26. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-27" data-level="1" x="861" y="210" width="14" height="14" rx="2" fill="#15595d"><title>27. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-28" data-level="4" x="861" y="227" width="14" height="14" rx="2" fill="#a1f1d4"><title>28. Okt 2026 · Aktivitätsstufe 4 von 4</title></rect>
+<rect data-day="2026-10-29" data-level="0" x="861" y="244" width="14" height="14" rx="2" fill="#1b3339"><title>29. Okt 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-10-30" data-level="1" x="861" y="261" width="14" height="14" rx="2" fill="#15595d"><title>30. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-10-31" data-level="1" x="861" y="278" width="14" height="14" rx="2" fill="#15595d"><title>31. Okt 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<text x="861" y="184" font-size="11" fill="#adccca" >Nov</text>
+<rect data-day="2026-11-01" data-level="3" x="861" y="295" width="14" height="14" rx="2" fill="#40b9aa"><title>1. Nov 2026 · Aktivitätsstufe 3 von 4</title></rect>
+<rect data-day="2026-11-02" data-level="2" x="878" y="193" width="14" height="14" rx="2" fill="#178480"><title>2. Nov 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-11-03" data-level="1" x="878" y="210" width="14" height="14" rx="2" fill="#15595d"><title>3. Nov 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-11-04" data-level="0" x="878" y="227" width="14" height="14" rx="2" fill="#1b3339"><title>4. Nov 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<rect data-day="2026-11-05" data-level="1" x="878" y="244" width="14" height="14" rx="2" fill="#15595d"><title>5. Nov 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-11-06" data-level="2" x="878" y="261" width="14" height="14" rx="2" fill="#178480"><title>6. Nov 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-11-07" data-level="1" x="878" y="278" width="14" height="14" rx="2" fill="#15595d"><title>7. Nov 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-11-08" data-level="4" x="878" y="295" width="14" height="14" rx="2" fill="#a1f1d4"><title>8. Nov 2026 · Aktivitätsstufe 4 von 4</title></rect>
+<rect data-day="2026-11-09" data-level="3" x="895" y="193" width="14" height="14" rx="2" fill="#40b9aa"><title>9. Nov 2026 · Aktivitätsstufe 3 von 4</title></rect>
+<rect data-day="2026-11-10" data-level="2" x="895" y="210" width="14" height="14" rx="2" fill="#178480"><title>10. Nov 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-11-11" data-level="2" x="895" y="227" width="14" height="14" rx="2" fill="#178480"><title>11. Nov 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-11-12" data-level="2" x="895" y="244" width="14" height="14" rx="2" fill="#178480"><title>12. Nov 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-11-13" data-level="2" x="895" y="261" width="14" height="14" rx="2" fill="#178480"><title>13. Nov 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-11-14" data-level="2" x="895" y="278" width="14" height="14" rx="2" fill="#178480"><title>14. Nov 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-11-15" data-level="4" x="895" y="295" width="14" height="14" rx="2" fill="#a1f1d4"><title>15. Nov 2026 · Aktivitätsstufe 4 von 4</title></rect>
+<rect data-day="2026-11-16" data-level="4" x="912" y="193" width="14" height="14" rx="2" fill="#a1f1d4"><title>16. Nov 2026 · Aktivitätsstufe 4 von 4</title></rect>
+<rect data-day="2026-11-17" data-level="4" x="912" y="210" width="14" height="14" rx="2" fill="#a1f1d4"><title>17. Nov 2026 · Aktivitätsstufe 4 von 4</title></rect>
+<rect data-day="2026-11-18" data-level="2" x="912" y="227" width="14" height="14" rx="2" fill="#178480"><title>18. Nov 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-11-19" data-level="2" x="912" y="244" width="14" height="14" rx="2" fill="#178480"><title>19. Nov 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-11-20" data-level="4" x="912" y="261" width="14" height="14" rx="2" fill="#a1f1d4"><title>20. Nov 2026 · Aktivitätsstufe 4 von 4</title></rect>
+<rect data-day="2026-11-21" data-level="1" x="912" y="278" width="14" height="14" rx="2" fill="#15595d"><title>21. Nov 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-11-22" data-level="4" x="912" y="295" width="14" height="14" rx="2" fill="#a1f1d4"><title>22. Nov 2026 · Aktivitätsstufe 4 von 4</title></rect>
+<rect data-day="2026-11-23" data-level="4" x="929" y="193" width="14" height="14" rx="2" fill="#a1f1d4"><title>23. Nov 2026 · Aktivitätsstufe 4 von 4</title></rect>
+<rect data-day="2026-11-24" data-level="1" x="929" y="210" width="14" height="14" rx="2" fill="#15595d"><title>24. Nov 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-11-25" data-level="2" x="929" y="227" width="14" height="14" rx="2" fill="#178480"><title>25. Nov 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-11-26" data-level="2" x="929" y="244" width="14" height="14" rx="2" fill="#178480"><title>26. Nov 2026 · Aktivitätsstufe 2 von 4</title></rect>
+<rect data-day="2026-11-27" data-level="1" x="929" y="261" width="14" height="14" rx="2" fill="#15595d"><title>27. Nov 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-11-28" data-level="1" x="929" y="278" width="14" height="14" rx="2" fill="#15595d"><title>28. Nov 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-11-29" data-level="1" x="929" y="295" width="14" height="14" rx="2" fill="#15595d"><title>29. Nov 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-11-30" data-level="0" x="946" y="193" width="14" height="14" rx="2" fill="#1b3339"><title>30. Nov 2026 · Aktivitätsstufe 0 von 4</title></rect>
+<text x="946" y="184" font-size="11" fill="#adccca" >Dez</text>
+<rect data-day="2026-12-01" data-level="1" x="946" y="210" width="14" height="14" rx="2" fill="#15595d"><title>1. Dez 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-12-02" data-level="1" x="946" y="227" width="14" height="14" rx="2" fill="#15595d"><title>2. Dez 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-12-03" data-level="1" x="946" y="244" width="14" height="14" rx="2" fill="#15595d"><title>3. Dez 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<rect data-day="2026-12-04" data-level="1" x="946" y="261" width="14" height="14" rx="2" fill="#15595d"><title>4. Dez 2026 · Aktivitätsstufe 1 von 4</title></rect>
+<text x="54" y="206" font-size="10" fill="#a5bfbe" text-anchor="end">Mo</text>
+<text x="54" y="257" font-size="10" fill="#a5bfbe" text-anchor="end">Do</text>
+<text x="54" y="308" font-size="10" fill="#a5bfbe" text-anchor="end">So</text>
+<text x="28" y="325" font-size="11" fill="#b7cfca" >Profilstand · 4. Dez 2026</text>
+<text x="852" y="325" font-size="11" fill="#b7cfca" >Weniger</text>
+<rect x="899" y="315" width="10" height="10" rx="2" fill="#1b3339"/>
+<rect x="913" y="315" width="10" height="10" rx="2" fill="#15595d"/>
+<rect x="927" y="315" width="10" height="10" rx="2" fill="#178480"/>
+<rect x="941" y="315" width="10" height="10" rx="2" fill="#40b9aa"/>
+<rect x="955" y="315" width="10" height="10" rx="2" fill="#a1f1d4"/>
+<text x="973" y="325" font-size="11" fill="#b7cfca" >Mehr</text>
+</g>
+</svg>
