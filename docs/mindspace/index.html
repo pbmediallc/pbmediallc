@@ -30,7 +30,7 @@
           </p>
         </div>
         <button type="button" id="open-floor" class="floor-button">
-          Original in 3D öffnen <span aria-hidden="true">↗</span>
+          Etage erkunden <span aria-hidden="true">↗</span>
         </button>
       </div>
       <section class="desk" aria-label="Arbeitsräume und Aufträge">
@@ -134,17 +134,40 @@
     <dialog id="floor" aria-labelledby="floor-title">
       <div class="dialog-head">
         <div>
-          <strong id="floor-title">Die 3D-Etage</strong>
-          <p>Wähle im Mindspace einen Raum oder starte die Führung.</p>
+          <strong id="floor-title">Öffne einen Arbeitsraum</strong>
         </div>
-        <button type="button" id="close-floor" aria-label="3D-Etage schließen">
+        <button type="button" id="close-floor" aria-label="Etage schließen">
           Schließen ×
         </button>
       </div>
-      <div id="frame-wrap"></div>
+      <div class="floor-plan">
+        <img
+          src="./etage.webp"
+          alt="Die F.R.I.D.A.Y.-Etage mit ECHOs Raum links und PIXELs Studio rechts."
+          width="1100"
+          height="700"
+        />
+        <button
+          type="button"
+          data-floor-room="echo"
+          aria-label="ECHOs Raum öffnen"
+        >
+          ECHO ↗
+        </button>
+        <button
+          type="button"
+          data-floor-room="pixel"
+          aria-label="PIXELs Studio öffnen"
+        >
+          PIXEL ↗
+        </button>
+      </div>
       <div class="dialog-foot">
-        <a href="https://patrickbresnigg.com/ki" target="_blank" rel="noopener"
-          >Original in einem neuen Tab öffnen ↗</a
+        <a
+          href="https://patrickbresnigg.com/ki#ki"
+          target="_blank"
+          rel="noopener"
+          >Zur 3D-Führung auf patrickbresnigg.com ↗</a
         >
       </div>
     </dialog>

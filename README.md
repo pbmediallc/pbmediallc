@@ -5,11 +5,16 @@
   <img src="assets/usage.svg" width="1040" alt="GitHub-Beitragskalender von Patrick Bresnigg, mit Projektbeginn Ende April 2026.">
 </picture>
 
-<p align="center"><a href="https://pbmediallc.github.io/pbmediallc/"><picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/pbmediallc/pbmediallc/main/assets/brain/gehirn.gif">
-    <img src="assets/brain/gehirn.png" width="400" alt="B.R.A.I.N. öffnen. F.R.I.D.A.Y.s dreidimensionales Gehirn mit zwei Hemisphären und Kleinhirn.">
-  </picture></a> <a href="https://patrickbresnigg.com/ki"><picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/pbmediallc/pbmediallc/main/assets/mindspace-tour.gif">
-    <img src="assets/mindspace-tour.png" width="400" alt="Mindspace öffnen. Von den Agentenräumen ins Content-Studio von PIXEL.">
-  </picture></a>
-</p>
+<a href="https://pbmediallc.github.io/pbmediallc/brain/">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/pbmediallc/pbmediallc/main/assets/brain-erleben-anim.webp">
+    <img src="assets/brain-erleben.webp" width="1100" alt="B.R.A.I.N. ausprobieren. Finde Lenas vereinbarten Termin und öffne die zugehörige Erinnerung.">
+  </picture>
+</a>
+
+<a href="https://pbmediallc.github.io/pbmediallc/mindspace/">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/pbmediallc/pbmediallc/main/assets/mindspace-erleben-anim.webp">
+    <img src="assets/mindspace-erleben.webp" width="1100" alt="Mindspace ausprobieren. Prüfe die Entwürfe von ECHO und PIXEL und entscheide über ihre Freigabe.">
+  </picture>
+</a>

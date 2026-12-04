@@ -222,19 +222,21 @@ get("controls").addEventListener("click", (event) => {
   get("controls").querySelector("button").focus({ preventScroll: true });
 });
 const dialog = get("floor");
-const original = "https://patrickbresnigg.com/ki#ki";
-get("open-floor").addEventListener("click", () => {
-  const frame = document.createElement("iframe");
-  frame.title = "Öffentliche F.R.I.D.A.Y.-Etage auf patrickbresnigg.com";
-  frame.referrerPolicy = "no-referrer";
-  frame.src = original;
-  get("frame-wrap").replaceChildren(frame);
+const floorButton = get("open-floor");
+let returnFocus = floorButton;
+floorButton.addEventListener("click", () => {
+  returnFocus = floorButton;
   dialog.showModal();
-  get("close-floor").focus();
+  dialog.querySelector('[data-floor-room="' + selected() + '"]').focus();
 });
 get("close-floor").addEventListener("click", () => dialog.close());
-dialog.addEventListener("close", () => {
-  get("frame-wrap").replaceChildren();
-  get("open-floor").focus();
+dialog.addEventListener("click", (event) => {
+  const roomButton = event.target.closest("[data-floor-room]");
+  if (!roomButton) return;
+  const room = roomButton.dataset.floorRoom;
+  returnFocus = document.querySelector('[data-room-link="' + room + '"]');
+  location.hash = room;
+  dialog.close();
 });
+dialog.addEventListener("close", () => returnFocus.focus());
 render();

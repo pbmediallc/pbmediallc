@@ -311,19 +311,15 @@ h2 {
   white-space: nowrap;
 }
 dialog {
-  width: min(1250px, 96vw);
-  height: min(930px, 91vh);
+  width: min(880px, 96vw, 108dvh);
   padding: 0;
   max-width: 100vw;
-  max-height: 100dvh;
+  max-height: 94dvh;
+  overflow: auto;
   background: #0d191c;
   color: var(--ink);
   border: 1px solid #576a64;
   border-radius: 15px;
-}
-dialog[open] {
-  display: grid;
-  grid-template-rows: auto minmax(0, 1fr) auto;
 }
 dialog::backdrop {
   background: #010507db;
@@ -339,12 +335,6 @@ dialog::backdrop {
 .dialog-head strong {
   font-size: 19px;
 }
-.dialog-head p {
-  margin: 3px 0 0;
-  font-size: 14px;
-  line-height: 1.3;
-  color: var(--mute);
-}
 .dialog-head button {
   padding: 8px 13px;
 }
@@ -352,16 +342,43 @@ dialog::backdrop {
   border-top: 1px solid var(--line);
   font-size: 13px;
 }
-#frame-wrap {
+.floor-plan {
   position: relative;
-  min-height: 0;
   background: #070e12;
 }
-iframe {
-  border: none;
+.floor-plan img {
   width: 100%;
-  height: 100%;
+  height: auto;
   display: block;
+}
+.floor-plan button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 0 14px;
+  min-height: 44px;
+  background: #0b1e25;
+  color: #e6fffa;
+  border: 1px solid #88e6d4;
+  border-radius: 22px;
+  font:
+    700 12px/1 ui-monospace,
+    monospace;
+  letter-spacing: 0.08em;
+  box-shadow: 0 2px 14px #000d;
+}
+.floor-plan button:is(:hover, :focus-visible) {
+  background: #b0f2e8;
+  color: #062421;
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+[data-floor-room="echo"] {
+  left: 27%;
+  top: 42%;
+}
+[data-floor-room="pixel"] {
+  left: 75%;
+  top: 54%;
 }
 @media (max-width: 760px) {
   .mast,
@@ -439,15 +456,6 @@ iframe {
   .dialog-head,
   .dialog-foot {
     padding: 12px;
-  }
-  .dialog-head p {
-    font-size: 12px;
-  }
-  dialog {
-    width: 100vw;
-    height: 100dvh;
-    border: 0;
-    border-radius: 0;
   }
 }
 .memory-link:not([hidden]) {
@@ -532,7 +540,4 @@ iframe {
 }
 #room-photo[src$="echo.webp"] {
   object-position: 96% 55%;
-}
-#frame-wrap {
-  background: #071015 url("./etage.webp") center / cover no-repeat;
 }
