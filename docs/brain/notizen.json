@@ -1,0 +1,195 @@
+{
+  "notizen": [
+    {
+      "id": "call-link",
+      "titel": "Call-Link für Lena",
+      "kurz": "Call-Link",
+      "typ": "Zusage",
+      "ordner": "eingang",
+      "datum": "2026-09-09",
+      "fakt": "Donnerstag · 10:00 Uhr",
+      "text": "Lena von Studio Nord hat den Termin bestätigt. Vor dem Gespräch soll der Link per WhatsApp an sie gehen.",
+      "tags": [
+        "Lena",
+        "Studio Nord",
+        "Call",
+        "Call-Link",
+        "Donnerstag",
+        "Termin",
+        "WhatsApp",
+        "ECHO"
+      ],
+      "verweise": [],
+      "echo": true
+    },
+    {
+      "id": "probelauf",
+      "titel": "Probelauf im Stadtgarten",
+      "kurz": "Probelauf",
+      "typ": "Termin",
+      "ordner": "sitzungen",
+      "datum": "2026-09-08",
+      "fakt": "10. September · 18:30 Uhr",
+      "text": "Am Donnerstag trifft sich das Tonteam am Glashaus. Beim Probelauf gehen wir die erste Station des Klangpfads ab und nehmen den Übergang vom Kiesweg zur Vogelwiese auf.",
+      "tags": [
+        "Treffen",
+        "Termin",
+        "September",
+        "Uhrzeit",
+        "Aufnahme"
+      ],
+      "verweise": [
+        {
+          "id": "ruhefenster",
+          "grund": "Deshalb erst um 18:30 Uhr"
+        },
+        {
+          "id": "glashaus",
+          "grund": "Hier trifft sich das Team"
+        },
+        {
+          "id": "mikrofone",
+          "grund": "Vor dem Start prüfen"
+        }
+      ]
+    },
+    {
+      "id": "ruhefenster",
+      "titel": "Das ruhige Zeitfenster",
+      "kurz": "Zeitfenster",
+      "typ": "Entscheidung",
+      "ordner": "entscheidungen",
+      "datum": "2026-09-07",
+      "fakt": "Eine halbe Stunde nach der Musikprobe",
+      "text": "Der Musikverein probt neben dem Garten bis 18 Uhr. Um 18:30 ist auch der Abbau vorbei. Für die Aufnahme brauchen wir den Kies unter den Füßen und die Vögel, ohne Musik im Hintergrund.",
+      "tags": [
+        "Warum",
+        "Uhrzeit",
+        "später",
+        "18:30",
+        "Probelauf",
+        "Ruhe"
+      ],
+      "verweise": [
+        {
+          "id": "klangpfad",
+          "grund": "Wofür wir Stille brauchen"
+        }
+      ]
+    },
+    {
+      "id": "glashaus",
+      "titel": "Treffpunkt am Glashaus",
+      "kurz": "Glashaus",
+      "typ": "Ortsnotiz",
+      "ordner": "wissen",
+      "datum": "2026-09-04",
+      "fakt": "Seitentor am östlichen Kiesweg",
+      "text": "Der Haupteingang liegt zu weit von der ersten Station entfernt. Das Seitentor am Glashaus hat eine flache Rampe. Dort lässt sich der Wagen mit Mikrofonen und Stativen direkt auf den Kiesweg schieben.",
+      "tags": [
+        "Ort",
+        "Treffpunkt",
+        "Weg",
+        "Anfahrt",
+        "Stadtgarten"
+      ],
+      "verweise": [
+        {
+          "id": "klangpfad",
+          "grund": "Gehört zum Projekt"
+        }
+      ]
+    },
+    {
+      "id": "mikrofone",
+      "titel": "Mikrofone für den Außentest",
+      "kurz": "Mikrofone",
+      "typ": "Checkliste",
+      "ordner": "projekte",
+      "datum": "2026-09-06",
+      "fakt": "Windschutz, Kopfhörer und Ersatzakku",
+      "text": "Vor dem Aufbau bekommt jedes Mikrofon einen Windschutz. Dann zehn Sekunden Kiesgeräusch aufnehmen und mit Kopfhörern gegenhören. Der Ersatzakku bleibt beim Aufnahmegerät.",
+      "tags": [
+        "Ausrüstung",
+        "Technik",
+        "Ton",
+        "Aufnahme",
+        "Checkliste"
+      ],
+      "verweise": [
+        {
+          "id": "wind",
+          "grund": "Ergebnis des Außentests"
+        }
+      ]
+    },
+    {
+      "id": "klangpfad",
+      "titel": "Klangpfad im Stadtgarten",
+      "kurz": "Klangpfad",
+      "typ": "Projekt",
+      "ordner": "projekte",
+      "datum": "2026-09-02",
+      "fakt": "Ein kurzer Hörspaziergang in drei Stationen",
+      "text": "Jede Station kombiniert einen Originalton aus dem Garten mit einem gesprochenen Satz. Der erste Abschnitt beginnt am Kiesweg und endet an der Vogelwiese. Erst nach dem Außentest wird er freigegeben.",
+      "tags": [
+        "Hörstück",
+        "Idee",
+        "Projekt",
+        "Ziel",
+        "Stadtgarten"
+      ],
+      "verweise": [
+        {
+          "id": "probelauf",
+          "grund": "Nächster Meilenstein"
+        }
+      ]
+    },
+    {
+      "id": "wind",
+      "titel": "Wind an der Vogelwiese",
+      "kurz": "Vogelwiese",
+      "typ": "Beobachtung",
+      "ordner": "eingang",
+      "datum": "2026-09-10",
+      "fakt": "Hinter der Hecke klingt die Aufnahme ruhiger",
+      "text": "Beim Probelauf drückt der Seitenwind direkt am Weg in das linke Mikrofon. Zwei Schritte hinter der Hecke bleibt der Vogelruf klar. Für den finalen Take markieren wir dort den Stativplatz.",
+      "tags": [
+        "Ergebnis",
+        "Rückblick",
+        "Test",
+        "Windschutz",
+        "Lösung"
+      ],
+      "verweise": [
+        {
+          "id": "freigabe",
+          "grund": "Führt zur Freigabe"
+        }
+      ]
+    },
+    {
+      "id": "freigabe",
+      "titel": "Erste Station freigegeben",
+      "kurz": "Freigabe",
+      "typ": "Entscheidung",
+      "ordner": "entscheidungen",
+      "datum": "2026-09-11",
+      "fakt": "Der Take hinter der Hecke kommt ins Hörstück",
+      "text": "Im Vergleich bleiben die Schritte auf dem Kies und der Vogelruf im zweiten Take gut zu unterscheiden. Damit ist die erste Station für den Schnitt freigegeben.",
+      "tags": [
+        "Freigabe",
+        "Schnitt",
+        "Entscheidung",
+        "Aufnahme"
+      ],
+      "verweise": [
+        {
+          "id": "klangpfad",
+          "grund": "Teil des Hörspaziergangs"
+        }
+      ]
+    }
+  ]
+}

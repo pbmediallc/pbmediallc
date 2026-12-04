@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0c1417" />
+    <meta
+      name="description"
+      content="Wähle einen Arbeitsraum von F.R.I.D.A.Y., prüfe den Auftrag und spiele eine Freigabe mit Beispieldaten durch."
+    />
+    <title>Mindspace · F.R.I.D.A.Y.</title>
+    <link rel="stylesheet" href="./mindspace.css" />
+    <script src="./mindspace.js" defer></script>
+  </head>
+  <body>
+    <header class="mast">
+      <a href="https://github.com/pbmediallc">Patrick Bresnigg</a
+      ><a class="muted" href="https://github.com/pbmediallc"
+        >GitHub-Profil ↗</a
+      >
+    </header>
+    <main>
+      <div class="intro">
+        <div>
+          <p class="kicker"><i></i> F.R.I.D.A.Y. / Beispielszenario</p>
+          <h1>Mindspace</h1>
+          <p>
+            Wähle einen Arbeitsraum. Prüfe einen Auftrag und spiele seine
+            Freigabe durch.
+          </p>
+        </div>
+        <button type="button" id="open-floor" class="floor-button">
+          Original in 3D öffnen <span aria-hidden="true">↗</span>
+        </button>
+      </div>
+      <section class="desk" aria-label="Arbeitsräume und Aufträge">
+        <nav class="rooms" aria-label="Arbeitsraum wählen">
+          <a href="#pixel" class="room-link" data-room-link="pixel"
+            ><span class="lamp pixel"></span
+            ><span><strong>PIXEL</strong><small>Content-Studio</small></span></a
+          >
+          <a href="#echo" class="room-link" data-room-link="echo"
+            ><span class="lamp echo"></span
+            ><span
+              ><strong>ECHO</strong><small>Customer Success</small></span
+            ></a
+          >
+        </nav>
+        <div class="desk-grid">
+          <figure class="stage">
+            <img
+              id="room-photo"
+              src="./pixel.webp"
+              alt="PIXEL im Content-Studio mit Ringlicht und Schnittplätzen"
+            />
+            <figcaption>
+              <span class="image-line"></span
+              ><span id="photo-caption">Content-Studio</span>
+            </figcaption>
+          </figure>
+          <section
+            class="assignment"
+            id="assignment"
+            aria-label="Beispielauftrag"
+          >
+            <p class="kicker" id="task-label">Auftrag an PIXEL</p>
+            <div class="state" id="state">Wartet auf Freigabe</div>
+            <h2 id="task-title">Karussell für Instagram einplanen</h2>
+            <p id="task-copy">
+              PIXEL hat sieben Folien über Automationen vorbereitet. Du
+              entscheidest, ob sie in den Redaktionsplan kommen.
+            </p>
+            <div id="detail" hidden>
+              <p class="detail-label" id="detail-label"></p>
+              <p id="detail-text"></p>
+              <p id="detail-extra"></p>
+            </div>
+            <section
+              id="slides"
+              aria-label="Sieben Folien des Beispielentwurfs"
+              hidden
+            >
+              <p class="slide-meta">
+                <span>Beispielentwurf</span><span id="slide-number">1 / 7</span>
+              </p>
+              <div class="slide-text" aria-live="polite" aria-atomic="true">
+                <h3 id="slide-title"></h3>
+                <p id="slide-copy"></p>
+              </div>
+              <div class="slide-nav">
+                <button type="button" id="slide-prev" aria-label="Vorige Folie">
+                  ←
+                </button>
+                <div id="dots" aria-hidden="true"></div>
+                <button
+                  type="button"
+                  id="slide-next"
+                  aria-label="Nächste Folie"
+                >
+                  →
+                </button>
+              </div>
+            </section>
+            <div id="controls" class="controls">
+              <button type="button" data-action="review" class="primary">
+                Entwurf prüfen <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <a
+              id="brain-link"
+              class="memory-link"
+              href="../brain/#call-link"
+              hidden
+              >Termin in B.R.A.I.N. ansehen ↗</a
+            >
+          </section>
+        </div>
+      </section>
+      <p class="note">
+        Die Räume und Beispielaufträge stammen aus der öffentlichen
+        F.R.I.D.A.Y.-Demo. Deine Auswahl spielt den Ablauf lokal durch.
+        <a href="https://patrickbresnigg.com/ki">Zur Originalseite ↗</a>
+      </p>
+      <p class="sr-only" id="announcement" role="status"></p>
+      <noscript
+        ><p>
+          Für die Raumwahl wird JavaScript benötigt.
+          <a href="https://patrickbresnigg.com/ki"
+            >Das öffentliche Mindspace öffnen.</a
+          >
+        </p></noscript
+      >
+    </main>
+    <dialog id="floor" aria-labelledby="floor-title">
+      <div class="dialog-head">
+        <div>
+          <strong id="floor-title">Die 3D-Etage</strong>
+          <p>Wähle im Mindspace einen Raum oder starte die Führung.</p>
+        </div>
+        <button type="button" id="close-floor" aria-label="3D-Etage schließen">
+          Schließen ×
+        </button>
+      </div>
+      <div id="frame-wrap"></div>
+      <div class="dialog-foot">
+        <a href="https://patrickbresnigg.com/ki" target="_blank" rel="noopener"
+          >Original in einem neuen Tab öffnen ↗</a
+        >
+      </div>
+    </dialog>
+  </body>
+</html>

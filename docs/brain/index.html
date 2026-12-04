@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#060c13" />
+    <meta
+      name="description"
+      content="Finde eine Beispielerinnerung in F.R.I.D.A.Y.s anatomischem Wissensmodell und folge ihren Verweisen."
+    />
+    <title>B.R.A.I.N. · Eine Erinnerung finden</title>
+    <link rel="stylesheet" href="./oberflaeche.css" />
+    <link rel="preload" href="./feld/00.webp" as="image" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top">
+        <div>
+          <a
+            class="eyebrow wordmark"
+            href="https://github.com/pbmediallc"
+            aria-label="Zurück zum GitHub-Profil"
+            >F.R.I.D.A.Y.</a
+          >
+          <h1>B.R.A.I.N.</h1>
+        </div>
+        <span class="demo"><i></i> Beispieldaten</span>
+      </header>
+      <main>
+        <form id="suche" role="search" autocomplete="off">
+          <label for="eingabe" class="sr">Im B.R.A.I.N. suchen</label
+          ><svg aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="10.7" cy="10.7" r="6.5" />
+            <path d="m16 16 5 5" /></svg
+          ><input
+            type="search"
+            id="eingabe"
+            placeholder="Im B.R.A.I.N. suchen …"
+            spellcheck="false"
+            aria-controls="treffer"
+          /><button
+            type="button"
+            class="leeren"
+            hidden
+            aria-label="Suche leeren"
+          >
+            ×</button
+          ><kbd>/</kbd>
+        </form>
+        <div class="arbeitsraum">
+          <section class="archiv panel" aria-label="Erinnerungen">
+            <header class="panelkopf">
+              <h2>Notizen</h2>
+              <span id="anzahl" class="counter"></span>
+            </header>
+            <div id="treffer"></div>
+            <p class="empty" id="leer" hidden>Keine passende Notiz gefunden.</p>
+          </section>
+          <section class="anatomie panel" aria-labelledby="feld-titel">
+            <header class="panelkopf">
+              <h2 id="feld-titel">Wissensfeld</h2>
+              <span id="feldstatus" class="status">Originalmodell</span>
+            </header>
+            <div class="feldwrap">
+              <div
+                class="feld"
+                id="feld"
+                aria-label="Drehbares anatomisches Gehirn mit anklickbaren Erinnerungen"
+              >
+                <img
+                  id="hirn"
+                  src="./feld/00.webp"
+                  alt="F.R.I.D.A.Y.s anatomisches Gehirn mit den Beispielnotizen"
+                  width="600"
+                  height="390"
+                  draggable="false"
+                /><svg
+                  id="verbindungen"
+                  aria-hidden="true"
+                  viewBox="0 0 600 390"
+                  preserveAspectRatio="none"
+                ></svg>
+                <div id="punkte"></div>
+              </div>
+            </div>
+            <footer class="feld-fuss">
+              <span
+                ><i class="punktlegende"></i
+                ><span id="fokuslegende">Geöffnete Notiz</span></span
+              >
+              <div class="drehen">
+                <button
+                  type="button"
+                  id="links"
+                  aria-label="Gehirn nach links drehen"
+                >
+                  ←</button
+                ><span>Ziehen zum Drehen</span
+                ><button
+                  type="button"
+                  id="rechts"
+                  aria-label="Gehirn nach rechts drehen"
+                >
+                  →
+                </button>
+              </div>
+            </footer>
+          </section>
+          <section
+            id="inspektor"
+            class="inspektor panel"
+            aria-labelledby="notiz-titel"
+            tabindex="-1"
+          >
+            <div id="inhalt"></div>
+          </section>
+        </div>
+        <p class="unterschrift">
+          Beispielnotizen aus dem Hörprojekt „Klangpfad im Stadtgarten“ und aus
+          ECHOs Gespräch mit Studio Nord.
+        </p>
+        <p id="meldung" class="sr" role="status" aria-live="polite"></p>
+      </main>
+    </div>
+    <noscript
+      >Zum Suchen und Öffnen der Beispielnotizen bitte JavaScript
+      aktivieren.</noscript
+    >
+    <script defer src="./anwendung.js"></script>
+  </body>
+</html>

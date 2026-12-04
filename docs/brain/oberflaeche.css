@@ -1,0 +1,734 @@
+@font-face {
+  font-family: Orbitron;
+  src: url("./schriften/Orbitron.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: Tech;
+  src: url("./schriften/ShareTechMono-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --bg: #060c13;
+  --panel: #0a131e;
+  --line: #213542;
+  --ink: #e5f3f5;
+  --muted: #a4bcc6;
+  --aqua: #8febf2;
+  --amber: #ffcb7b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 18% -25%, #16313a55, transparent 52%), var(--bg);
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--aqua);
+  outline-offset: 3px;
+}
+button:disabled {
+  cursor: default;
+}
+button:active {
+  translate: 0 1px;
+}
+.app {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: clamp(20px, 3.4vw, 56px);
+}
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 24px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-family: Orbitron, sans-serif;
+  font-size: clamp(32px, 3.8vw, 58px);
+  font-weight: 580;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+}
+.eyebrow,
+.status,
+.counter,
+.kategorie,
+.verweis-titel,
+.zeit,
+.punkt-label,
+.demo,
+.feld-fuss,
+.unterschrift,
+.notizart,
+.panelkopf h2 {
+  font-family: Tech, ui-monospace, monospace;
+}
+.wordmark {
+  display: block;
+  font-family: Orbitron, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--aqua);
+  margin: 0 0 7px 2px;
+}
+.demo,
+.status {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+.demo {
+  border: 1px solid var(--line);
+  padding: 7px 12px;
+  border-radius: 20px;
+}
+.demo i,
+.punktlegende {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: var(--aqua);
+  border-radius: 50%;
+}
+.demo i {
+  box-shadow: 0 0 9px #6addf566;
+}
+#suche {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 740px;
+  border: 1px solid #385360;
+  border-radius: 10px;
+  background: #0b1721;
+  padding: 0 12px 0 16px;
+  margin: 0 0 22px;
+  min-height: 48px;
+}
+#suche:focus-within {
+  border-color: var(--aqua);
+  box-shadow: 0 0 0 2px #74cde51a;
+}
+#suche svg {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  stroke: var(--aqua);
+  stroke-width: 1.7;
+  fill: none;
+}
+#eingabe {
+  min-width: 0;
+  flex: 1;
+  border: 0;
+  outline: none;
+  background: transparent;
+  line-height: 1.4;
+  font-size: 17px;
+  padding: 12px 0;
+  appearance: none;
+  -webkit-appearance: none;
+}
+#eingabe:focus-visible {
+  outline: none;
+}
+#eingabe::placeholder {
+  color: #a8c3cb;
+}
+#eingabe::-webkit-search-cancel-button {
+  display: none;
+}
+kbd,
+.leeren,
+.drehen button {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  border-radius: 5px;
+  width: 27px;
+  height: 27px;
+}
+kbd {
+  font:
+    14px Tech,
+    monospace;
+}
+.leeren {
+  font-size: 21px;
+}
+.arbeitsraum {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.71fr) minmax(275px, 1.76fr) minmax(
+      244px,
+      1.08fr
+    );
+  gap: 12px;
+  align-items: stretch;
+}
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: linear-gradient(150deg, #0c1721, #0a121b);
+  min-width: 0;
+  overflow: hidden;
+}
+.panelkopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 17px 16px;
+  border-bottom: 1px solid var(--line);
+  min-height: 50px;
+}
+.panelkopf h2,
+.verweis-titel {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #bfccd0;
+  font-weight: 400;
+}
+.counter {
+  font-size: 12px;
+  color: var(--aqua);
+  white-space: nowrap;
+}
+.status {
+  font-size: 11px;
+}
+.archiv {
+  padding: 0 0 10px;
+}
+.notizwahl {
+  width: 100%;
+  border: 0;
+  border-left: 2px solid transparent;
+  padding: 12px 14px 12px 13px;
+  border-radius: 0;
+  display: grid;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.3;
+  gap: 4px;
+  background: transparent;
+}
+.notizwahl:hover,
+.verweis:hover {
+  background: #132633;
+}
+.notizwahl[aria-current="true"] {
+  border-left-color: var(--aqua);
+  background: #122732;
+}
+.notizart,
+.kategorie,
+.zeit {
+  font-size: 12px;
+  color: var(--muted);
+}
+.notizart {
+  line-height: 1.1;
+}
+.empty {
+  color: var(--muted);
+  padding: 18px;
+  font-size: 14px;
+}
+.anatomie {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+.anatomie .panelkopf {
+  padding-inline: 18px;
+  border-bottom-color: transparent;
+}
+.feldwrap {
+  flex: 1;
+  display: grid;
+  align-items: center;
+  background: var(--bg);
+}
+.feld {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 600/390;
+  isolation: isolate;
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+}
+.feld:active {
+  cursor: grabbing;
+}
+#hirn,
+#verbindungen,
+#punkte {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#hirn {
+  object-fit: contain;
+  pointer-events: none;
+}
+#verbindungen,
+#punkte {
+  pointer-events: none;
+}
+.linie {
+  stroke: #ffd383;
+  stroke-width: 1.45;
+  fill: none;
+  stroke-dasharray: 3 4;
+  opacity: 0.95;
+}
+.nadel {
+  --ton: #91ecf7;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: none;
+  display: grid;
+  place-items: center;
+  pointer-events: auto;
+  touch-action: manipulation;
+  z-index: 1;
+}
+.nadel i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ton);
+  border: 1px solid #e8fcff;
+  box-shadow:
+    0 0 0 2px #06111f,
+    0 0 12px var(--ton);
+}
+.nadel:hover,
+.nadel:focus-visible,
+.nadel.auswahl {
+  z-index: 3;
+}
+.nadel.auswahl i {
+  background: var(--amber);
+  width: 13px;
+  height: 13px;
+  border: 2px solid #fff5d8;
+  box-shadow:
+    0 0 0 4px #473a24aa,
+    0 0 0 5px var(--amber),
+    0 0 18px #ffc968;
+}
+.nadel.stumm {
+  opacity: 0.2;
+  z-index: 0;
+}
+.punkt-label {
+  visibility: hidden;
+  position: absolute;
+  left: calc(50% + 13px);
+  bottom: calc(50% + 5px);
+  background: #071019eb;
+  color: var(--ink);
+  padding: 3px 5px;
+  font-size: 11px;
+  white-space: nowrap;
+  border-radius: 3px;
+  border: 1px solid var(--line);
+  pointer-events: none;
+}
+.nadel.west .punkt-label {
+  left: auto;
+  right: calc(50% + 13px);
+}
+.nadel:hover .punkt-label,
+.nadel:focus-visible .punkt-label,
+.nadel.auswahl .punkt-label {
+  visibility: visible;
+}
+.nadel.auswahl .punkt-label {
+  color: var(--amber);
+  border-color: #8b713d;
+}
+.feld-fuss {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  border-top: 1px solid var(--line);
+  font-size: 11px;
+  color: var(--muted);
+}
+.feld-fuss > span,
+.drehen {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.punktlegende {
+  background: var(--amber);
+  width: 6px;
+  height: 6px;
+}
+.drehen {
+  gap: 6px;
+}
+.drehen button {
+  width: 30px;
+  height: 30px;
+  color: var(--aqua);
+  font-size: 17px;
+}
+.inspektor {
+  padding: clamp(17px, 1.8vw, 27px);
+  scroll-margin: 10px;
+}
+.kategorie {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--amber);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.kategorie:before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  background: var(--amber);
+  transform: rotate(45deg);
+}
+#notiz-titel {
+  font-size: clamp(21px, 2.25vw, 34px);
+  font-weight: 620;
+  letter-spacing: -0.035em;
+  line-height: 1.06;
+  margin: 12px 0 9px;
+  text-wrap: balance;
+}
+.zeit {
+  display: block;
+  color: #aab8bf;
+}
+.fakt {
+  margin: 18px 0 9px;
+  font-size: clamp(15px, 1.4vw, 20px);
+  font-weight: 600;
+  line-height: 1.34;
+  color: #eafafb;
+}
+.notiztext {
+  font-size: 14px;
+  line-height: 1.57;
+  color: #c1d1d7;
+}
+.verweise {
+  margin-top: 21px;
+}
+.verweis-titel {
+  font-size: 11px;
+  margin-bottom: 7px;
+}
+.verweis {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-align: left;
+}
+.verweis span {
+  display: grid;
+  gap: 4px;
+}
+.verweis strong {
+  font-size: 14px;
+  font-weight: 500;
+}
+.verweis small {
+  color: var(--muted);
+  font:
+    11px/1.25 Tech,
+    monospace;
+}
+.verweis i {
+  font:
+    16px Tech,
+    monospace;
+  color: var(--aqua);
+  margin-left: auto;
+}
+.unterschrift {
+  margin: 13px 2px 0;
+  color: #859ea8;
+  font-size: 12px;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+[hidden] {
+  display: none !important;
+}
+@media (min-width: 1450px) {
+  .notizwahl {
+    padding-block: 15px;
+  }
+  .notiztext {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1030px) {
+  .app {
+    padding: 22px;
+  }
+  .arbeitsraum {
+    grid-template-columns: minmax(220px, 0.8fr) minmax(320px, 1.2fr);
+  }
+  .archiv {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .anatomie {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .inspektor {
+    grid-column: 1/-1;
+  }
+  .inspektor #inhalt {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(170px, 0.9fr);
+    gap: 30px;
+  }
+  .verweise {
+    margin-top: 0;
+  }
+  .notizwahl {
+    padding-block: 8px;
+  }
+}
+@media (max-width: 690px) {
+  .app {
+    padding: 18px 13px 26px;
+  }
+  .top {
+    padding: 2px 2px 16px;
+    margin-bottom: 15px;
+  }
+  .wordmark {
+    font-size: 9px;
+  }
+  .demo {
+    font-size: 11px;
+    padding: 6px 9px;
+  }
+  #suche {
+    min-height: 46px;
+    margin-bottom: 12px;
+  }
+  .arbeitsraum {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .archiv {
+    order: 0;
+    padding: 0;
+  }
+  .archiv .panelkopf {
+    border: 0;
+    padding: 9px 11px 4px;
+    min-height: 0;
+  }
+  .panelkopf h2 {
+    font-size: 11px;
+  }
+  .counter {
+    font-size: 11px;
+  }
+  #treffer {
+    display: flex;
+    overflow-x: auto;
+    min-height: 0;
+    padding: 0 5px 5px;
+    gap: 3px;
+    scrollbar-width: thin;
+    scrollbar-color: #34505c transparent;
+  }
+  .notizwahl {
+    width: auto;
+    min-width: 105px;
+    max-width: 180px;
+    border-left: 0;
+    border-bottom: 2px solid transparent;
+    padding: 7px 8px;
+    flex: none;
+    font-size: 13px;
+    gap: 3px;
+    border-radius: 3px;
+  }
+  .notizwahl[aria-current="true"] {
+    border-bottom-color: var(--aqua);
+  }
+  .notizart {
+    font-size: 10px;
+  }
+  .anatomie {
+    order: 1;
+  }
+  .anatomie .panelkopf {
+    padding: 10px 12px 2px;
+    min-height: 0;
+  }
+  .status {
+    font-size: 10px;
+  }
+  .feldwrap {
+    margin-top: -1px;
+  }
+  .feld-fuss {
+    font-size: 10px;
+    padding: 5px 10px;
+  }
+  .drehen button {
+    width: 32px;
+  }
+  .feld {
+    max-width: 500px;
+    margin: auto;
+  }
+  .inspektor {
+    order: 2;
+    padding: 16px;
+  }
+  .inspektor #inhalt {
+    display: block;
+  }
+  #notiz-titel {
+    font-size: 25px;
+  }
+  .verweise {
+    margin-top: 20px;
+  }
+  .unterschrift {
+    font-size: 11px;
+  }
+  .notiztext {
+    font-size: 15px;
+  }
+  .feld-fuss .drehen span {
+    font-size: 10px;
+  }
+  .nadel {
+    width: 28px;
+    height: 28px;
+  }
+  .nadel i {
+    width: 8px;
+    height: 8px;
+  }
+  .nadel.auswahl i {
+    width: 10px;
+    height: 10px;
+  }
+  .punkt-label {
+    font-size: 10px;
+  }
+  .fakt {
+    margin-top: 13px;
+  }
+  .top h1 {
+    font-size: 35px;
+  }
+}
+.verweis-titel.eingehend {
+  margin-top: 14px;
+}
+.notizwahl.tastatur {
+  box-shadow: inset 0 0 0 1px var(--aqua);
+}
+.verweis.echo {
+  text-decoration: none;
+  color: var(--ink);
+}
+.kopieren {
+  border: 0;
+  background: transparent;
+  color: var(--aqua);
+  font:
+    12px Tech,
+    monospace;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  display: inline-block;
+  margin-top: 13px;
+  padding: 4px 0;
+}
+.nadel.trefferpunkt:not(.auswahl) i {
+  box-shadow:
+    0 0 0 2px #06111f,
+    0 0 0 3px var(--aqua),
+    0 0 15px var(--aqua);
+}
+
+a.wordmark {
+  width: max-content;
+  text-decoration: none;
+}
+a.wordmark:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+a.wordmark:focus-visible {
+  outline: 2px solid var(--aqua);
+  outline-offset: 3px;
+}
