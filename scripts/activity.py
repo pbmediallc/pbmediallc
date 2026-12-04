@@ -14,7 +14,19 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = "https://github.com/users/pbmediallc/contributions"
 DAY = timedelta(days=1)
 MONTHS = ("Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez")
-COLORS = ("#1b3339", "#15595d", "#178480", "#40b9aa", "#a1f1d4")
+# GitHub embeds SVGs as images. Their media query inherits the page's active color scheme.
+STYLE = """<style>
+text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif}
+.value{fill:#1f2328;font-weight:600;letter-spacing:-2px}
+.label{fill:#1f2328}.muted{fill:#57606a}
+rect{stroke:#1f2328;stroke-opacity:.065;stroke-width:1}
+.l0{fill:#e9edf1}.l1{fill:#a4eabd}.l2{fill:#56c88a}.l3{fill:#299763}.l4{fill:#146742}
+@media(prefers-color-scheme:dark){
+.value,.label{fill:#f0f6fc}.muted{fill:#a0aab5}
+rect{stroke:#f0f6fc;stroke-opacity:.07}
+.l0{fill:#1c232c}.l1{fill:#154b38}.l2{fill:#177651}.l3{fill:#34a974}.l4{fill:#76daa0}
+}
+</style>"""
 
 
 class CalendarParser(HTMLParser):
@@ -53,7 +65,7 @@ class CalendarParser(HTMLParser):
         result = {}
         for key, (day, level) in self.cells.items():
             count = self.counts[key]
-            if day in result or not 0 <= level < len(COLORS) or (count == 0) != (level == 0):
+            if day in result or not 0 <= level < 5 or (count == 0) != (level == 0):
                 raise ValueError("Inconsistent public GitHub day")
             result[day] = (count, level)
         return result
@@ -83,13 +95,13 @@ def short_date(day):
     return f"{day.day}. {MONTHS[day.month - 1]} {day.year}"
 
 
-def label(x, y, value, size, fill="#edf6ef", **attrs):
+def label(x, y, value, size, kind="muted", **attrs):
     style = " ".join(f'{key.replace("_", "-")}="{value}"' for key, value in attrs.items())
-    return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" {style}>{value}</text>'
+    return f'<text x="{x}" y="{y}" font-size="{size}" class="{kind}" {style}>{value}</text>'
 
 
 def grid(days, data, x, y, pitch, side):
-    first, last = days[0], days[-1]
+    first = days[0]
     origin = first - first.weekday() * DAY
     rows = []
     previous_label_x = -100
@@ -97,7 +109,7 @@ def grid(days, data, x, y, pitch, side):
         column = (day - origin).days // 7
         cx, cy = x + column * pitch, y + day.weekday() * pitch
         if (day.day == 1 or (day == first and day.day <= 18)) and cx - previous_label_x >= 31:
-            rows.append(label(cx, y - 9, MONTHS[day.month - 1], 11, "#adccca"))
+            rows.append(label(cx, y - 9, MONTHS[day.month - 1], 12))
             previous_label_x = cx
         count, level = data[day]
         attributes = f'data-day="{day.isoformat()}" data-level="{level}"'
@@ -105,10 +117,10 @@ def grid(days, data, x, y, pitch, side):
         if count is not None:
             attributes += f' data-count="{count}"'
             detail = f"{count} " + ("Beitrag" if count == 1 else "Beiträge")
-        rows.append(f'<rect {attributes} x="{cx}" y="{cy}" width="{side}" height="{side}" rx="2" fill="{COLORS[level]}">'
+        rows.append(f'<rect {attributes} x="{cx}" y="{cy}" width="{side}" height="{side}" rx="2.5" class="l{level}">'
                     f'<title>{short_date(day)} · {detail}</title></rect>')
     for offset, name in [(0, "Mo"), (3, "Do"), (6, "So")]:
-        rows.append(label(x - 8, y + offset * pitch + side - 1, name, 10, "#a5bfbe", text_anchor="end"))
+        rows.append(label(x - 8, y + offset * pitch + side - 1, name, 11, text_anchor="end"))
     return rows
 
 
@@ -126,47 +138,37 @@ def render(days, data, mobile=False, snapshot_total=None):
         weeks = len({day - day.weekday() * DAY for day in active_days})
         third_metric = (weeks, "Aktive Wochen")
         detail = f"{weeks} aktive Wochen. Tagesfarben aus dem GitHub-Profil."
-    width, height = (430, 443) if mobile else (1040, 342)
-    edge = 18 if mobile else 28
-    metric_x = [edge, 152, 275] if mobile else [edge, 288, 524]
+    width, height = (420, 334) if mobile else (1040, 252)
+    metric_x = [2, 145, 285] if mobile else [1, 248, 465]
     dates = f"{short_date(days[0])} – {short_date(days[-1])}"
     source = "snapshot" if snapshot_total is not None else "daily"
     parts = [
         f'<svg data-source="{source}" data-total="{total}" xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
         '<title id="title">GitHub-Aktivität von Patrick Bresnigg</title>',
         f'<desc id="desc">{dates}. {number(total)} Beiträge, {active} aktive Tage. {detail}</desc>',
-        '<defs><linearGradient id="surface" x2="1" y2="0.45" gradientUnits="objectBoundingBox"><stop stop-color="#0b1d23"/><stop offset="1" stop-color="#0b2629"/></linearGradient></defs>',
-        f'<rect width="{width}" height="{height}" rx="15" fill="url(#surface)"/>',
-        f'<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">',
-        label(edge, 31 if mobile else 34, "GITHUB-AKTIVITÄT", 13, "#93e4d5", font_weight="700", letter_spacing="1.8"),
-        label(edge if mobile else width-edge, 55 if mobile else 34, dates, 13, "#bdd3d0", text_anchor="start" if mobile else "end"),
+        STYLE, "<g>",
     ]
-    metric_y = 109
-    for i, (value, name) in enumerate([(total, "Beiträge"), (active, "Aktive Tage"), third_metric]):
-        parts.append(label(metric_x[i], metric_y, number(value), 47 if mobile else 65, "#98efcf" if i == 0 else "#f0f6ef", font_weight="600", letter_spacing="-2"))
-        parts.append(label(metric_x[i], metric_y + 23, name, 15, "#d3e4e0"))
-    if snapshot_total is None and peak:
-        if mobile:
-            parts.append(label(metric_x[2], 151, short_date(best_day), 11, "#a7c4c0"))
-        else:
-            parts.append(label(metric_x[2] + 81, metric_y + 23, short_date(best_day), 13, "#a7c4c0"))
-    rule_y = 166 if mobile else 155
-    parts.append(f'<path d="M{edge} {rule_y}H{width-edge}" stroke="#305055"/>')
+    metric_y = 38 if mobile else 48
+    for x, (value, name) in zip(metric_x, [(total, "GitHub-Beiträge"), (active, "Aktive Tage"), third_metric]):
+        parts.append(label(x, metric_y, number(value), 43 if mobile else 53, "value"))
+        parts.append(label(x, metric_y + 20, name, 15, "label"))
     if mobile:
         first_monday = days[0] - days[0].weekday() * DAY
         split = first_monday + timedelta(weeks=27)
-        parts.extend(grid([day for day in days if day < split], data, 43, 194, 14, 11))
-        parts.extend(grid([day for day in days if day >= split], data, 43, 316, 14, 11))
+        parts.extend(grid([day for day in days if day < split], data, 34, 89, 14, 11))
+        parts.extend(grid([day for day in days if day >= split], data, 34, 210, 14, 11))
     else:
-        parts.extend(grid(days, data, 62, 193, 17, 14))
-    legend_y = height - 17
-    if snapshot_total is not None:
-        parts.append(label(edge, legend_y, f"Profilstand · {short_date(days[-1])}", 11, "#b7cfca"))
-    legend_x = width - edge - 160
-    parts.append(label(legend_x, legend_y, "Weniger", 11, "#b7cfca"))
-    for i, color in enumerate(COLORS):
-        parts.append(f'<rect x="{legend_x+47+i*14}" y="{legend_y-10}" width="10" height="10" rx="2" fill="{color}"/>')
-    parts.append(label(legend_x+121, legend_y, "Mehr", 11, "#b7cfca"))
+        parts.extend(grid(days, data, 30, 94, 19, 15))
+    footer_y = height - 4
+    footnote = f"Stand {short_date(days[-1])}"
+    if snapshot_total is None and peak:
+        footnote = f"Spitzentag am {short_date(best_day)}"
+    parts.append(label(1, footer_y, footnote, 12))
+    legend_x = width - 158
+    parts.append(label(legend_x, footer_y, "Weniger", 12))
+    for i in range(5):
+        parts.append(f'<rect x="{legend_x+49+i*14}" y="{footer_y-10}" width="10" height="10" rx="2" class="l{i}"/>')
+    parts.append(label(legend_x+123, footer_y, "Mehr", 12))
     parts.extend(["</g>", "</svg>"])
     return "\n".join(parts) + "\n"
 

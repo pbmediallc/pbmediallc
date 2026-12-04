@@ -3,152 +3,60 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#071719" />
     <meta
       name="description"
-      content="Eine interaktive Beispielkarte aus der Welt von F.R.I.D.A.Y. Entdecke, wie ein Gespräch zur Entscheidung und zur Aufgabe wird."
+      content="Drei Ansichten der originalen B.R.A.I.N. · Karte aus F.R.I.D.A.Y., aufgenommen mit Beispielnotizen."
     />
     <title>B.R.A.I.N. · Karte — Patrick Bresnigg</title>
     <link rel="stylesheet" href="./karte.css" />
     <script src="./karte.js" defer></script>
   </head>
   <body>
-    <header>
-      <a class="wordmark" href="https://github.com/pbmediallc"
-        >Patrick Bresnigg</a
-      ><a class="back" href="https://github.com/pbmediallc"
-        >Zum GitHub-Profil ↗</a
-      >
-    </header>
     <main>
-      <div class="intro">
-        <p class="label">F.R.I.D.A.Y. / Beispieldaten</p>
-        <h1>B.R.A.I.N. <i>· Karte</i></h1>
-        <p>
-          B.R.A.I.N. verbindet F.R.I.D.A.Y.s Notizen und Gedächtnis. Wähle einen
-          Knoten und folge der Spur vom Gespräch bis zur Aufgabe.
-        </p>
-      </div>
-      <section
-        class="workbench"
-        aria-label="Interaktive Beispielkarte zum Team-Posteingang"
-      >
-        <div class="map">
-          <div class="map-caption">
-            <span class="signal"></span> Team-Posteingang
-          </div>
-          <div class="constellation">
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 100 100"
-              preserveAspectRatio="none"
-            >
-              <line
-                data-edge="projekt besprechung"
-                x1="19"
-                y1="48"
-                x2="48"
-                y2="20"
-              />
-              <line
-                data-edge="besprechung entscheidung"
-                x1="48"
-                y1="20"
-                x2="81"
-                y2="46"
-              />
-              <line
-                data-edge="entscheidung aufgabe"
-                x1="81"
-                y1="46"
-                x2="49"
-                y2="78"
-              />
-              <line
-                data-edge="aufgabe projekt"
-                x1="49"
-                y1="78"
-                x2="19"
-                y2="48"
-              />
-            </svg>
-            <a class="knoten" id="k-projekt" href="#projekt"
-              ><span></span>Projekt</a
-            >
-            <a class="knoten" id="k-besprechung" href="#besprechung"
-              ><span></span>Besprechung</a
-            >
-            <a class="knoten" id="k-entscheidung" href="#entscheidung"
-              ><span></span>Entscheidung</a
-            >
-            <a class="knoten" id="k-aufgabe" href="#aufgabe"
-              ><span></span>Aufgabe</a
-            >
-          </div>
-          <div class="legend"><span></span> Direkte Verbindung</div>
+      <header>
+        <div>
+          <h1>B.R.A.I.N. <span>· Karte</span></h1>
+          <p>F.R.I.D.A.Y.s Wissenskarte mit Beispielnotizen.</p>
         </div>
-        <div class="notizen">
-          <p class="label">Geöffnete Notiz</p>
-          <div id="inhalt" aria-live="polite" aria-atomic="true">
-            <article id="besprechung">
-              <p class="art">Besprechung</p>
-              <h2>Was im Posteingang liegen bleibt</h2>
-              <p>
-                Im Montagsgespräch fällt auf, dass zwei Anfragen noch auf
-                Antwort warten. Das Team beschließt, den gemeinsamen Eingang
-                jeden Morgen zu sichten.
-              </p>
-              <nav aria-label="Verknüpfte Notizen">
-                <a href="#projekt">← Zum Projekt</a
-                ><a href="#entscheidung">Zur Entscheidung →</a>
-              </nav>
-            </article>
-            <article id="entscheidung">
-              <p class="art">Entscheidung</p>
-              <h2>Den Eingang täglich sichten</h2>
-              <p>
-                Bis zehn Uhr bekommt jede neue Anfrage eine zuständige Person.
-                Wer später antwortet, hinterlegt den nächsten Schritt direkt an
-                der Anfrage.
-              </p>
-              <nav aria-label="Verknüpfte Notizen">
-                <a href="#besprechung">← Zur Besprechung</a
-                ><a href="#aufgabe">Zur Aufgabe →</a>
-              </nav>
-            </article>
-            <article id="aufgabe">
-              <p class="art">Aufgabe</p>
-              <h2>Den ersten Durchlauf übernehmen</h2>
-              <p>
-                Am Dienstag öffnet die Frühschicht den Team-Posteingang,
-                verteilt die neuen Anfragen und markiert offene Rückfragen für
-                die Übergabe.
-              </p>
-              <nav aria-label="Verknüpfte Notizen">
-                <a href="#entscheidung">← Zur Entscheidung</a
-                ><a href="#projekt">Zum Projekt →</a>
-              </nav>
-            </article>
-            <article id="projekt">
-              <p class="art">Projekt</p>
-              <h2>Ein gemeinsamer Posteingang</h2>
-              <p>
-                Das Team bündelt seine Anfragen an einem Ort. Zu diesem Projekt
-                gehören die ursprüngliche Besprechung und die erste Aufgabe aus
-                dem neuen Ablauf.
-              </p>
-              <nav aria-label="Verknüpfte Notizen">
-                <a href="#aufgabe">← Zur Aufgabe</a
-                ><a href="#besprechung">Zur Besprechung →</a>
-              </nav>
-            </article>
-          </div>
-        </div>
+        <a class="back" href="https://github.com/pbmediallc"
+          >GitHub-Profil ↗</a
+        >
+      </header>
+      <nav aria-label="Ansicht wählen">
+        <a href="#uebersicht">Übersicht</a>
+        <a href="#umfeld">Projekte</a>
+        <a href="#detail">Team-Posteingang</a>
+      </nav>
+      <section aria-label="Aufnahmen aus F.R.I.D.A.Y.">
+        <figure id="uebersicht">
+          <picture>
+            <source
+              media="(prefers-reduced-motion: no-preference)"
+              srcset="
+                https://raw.githubusercontent.com/pbmediallc/pbmediallc/main/assets/brain/wissenskarte.gif
+              "
+            />
+            <img
+              src="https://raw.githubusercontent.com/pbmediallc/pbmediallc/main/assets/brain/wissenskarte.png"
+              alt="Gesamtansicht der verknüpften Beispielnotizen im Originalrenderer von F.R.I.D.A.Y."
+            />
+          </picture>
+        </figure>
+        <figure id="umfeld">
+          <img
+            src="./brain-umfeld.png"
+            alt="Der Bereich Projekte und seine verknüpften Beispielnotizen."
+            loading="lazy"
+          />
+        </figure>
+        <figure id="detail">
+          <img
+            src="./brain-detail.png"
+            alt="Die ausgewählte Beispielnotiz Team-Posteingang mit ihren hervorgehobenen Wikilinks."
+            loading="lazy"
+          />
+        </figure>
       </section>
-      <footer>
-        <span>Beispielkarte von Patrick Bresnigg</span
-        ><a href="https://patrickbresnigg.com/ki">Den Mindspace erkunden ↗</a>
-      </footer>
     </main>
   </body>
 </html>
