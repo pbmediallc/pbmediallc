@@ -1,10 +1,17 @@
 [![Patrick Bresnigg · PB Media LLC · KI-Systeme und Automation](assets/patrick-bresnigg.png)](https://patrickbresnigg.com/)
 
-Ich war Sommelier, bin über den Vertrieb ins Online-Business gekommen und habe als COO Marketing und Vertrieb zusammengebracht. Heute baue ich die Software, die ich mir damals gewünscht hätte.
+Früher war ich Sommelier, später COO in einem Online-Business. Heute baue ich die Software, die ich mir damals zwischen Vertrieb und Buchhaltung gewünscht hätte.
 
 ### F.R.I.D.A.Y. auf meinem Schreibtisch
 
-Meine KI-Assistentin begleitet mich auf Mac und iPhone. Morgens fasst sie meine Post zusammen und erinnert mich daran, wem ich noch eine Antwort schulde. Im **Mindspace** kannst du dich mit Beispieldaten durch einen Teil von F.R.I.D.A.Y. führen lassen.
+Meine KI-Assistentin begleitet mich auf Mac und iPhone. Morgens fasst sie meine Post zusammen und erinnert mich daran, wem ich noch eine Antwort schulde. Hier siehst du ihren **Mindspace**. Die öffentliche Führung zeigt seine acht Räume mit Beispieldaten.
+
+<a href="https://patrickbresnigg.com/ki">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/pbmediallc/pbmediallc/main/assets/mindspace.gif">
+    <img src="assets/mindspace.png" width="900" alt="Der leuchtende Kern von F.R.I.D.A.Y., umgeben von den Räumen ihres Mindspace.">
+  </picture>
+</a>
 
 [Mindspace erkunden ↗](https://patrickbresnigg.com/ki)
 
