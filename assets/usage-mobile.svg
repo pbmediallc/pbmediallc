@@ -1,6 +1,6 @@
-<svg data-source="daily" data-total="6762" xmlns="http://www.w3.org/2000/svg" width="420" height="236" viewBox="0 0 420 236" role="img" aria-labelledby="title desc">
+<svg data-source="daily" data-total="6770" xmlns="http://www.w3.org/2000/svg" width="420" height="236" viewBox="0 0 420 236" role="img" aria-labelledby="title desc">
 <title id="title">GitHub-Aktivität von Patrick Bresnigg</title>
-<desc id="desc">Projektstart Ende April 2026. Die Schraffur zeigt die Phase ohne Tageszählung. GitHub-Zählzeitraum 18. Dez 2025 – 17. Dez 2026. 6.762 Beiträge, 162 aktive Tage. Höchster Tageswert: 491.</desc>
+<desc id="desc">Projektstart Ende April 2026. Die Schraffur zeigt die Phase ohne Tageszählung. GitHub-Zählzeitraum 19. Dez 2025 – 18. Dez 2026. 6.770 Beiträge, 163 aktive Tage. Höchster Tageswert: 491.</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif}
 .value{fill:#1f2328;font-weight:600;letter-spacing:-2px}
@@ -17,9 +17,9 @@ rect{stroke:#f0f6fc;stroke-opacity:.07}
 </style>
 <defs><pattern id="phase" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M-2 2L2 -2M0 9L9 0M7 11L11 7" class="hatch" fill="none" stroke-width="1"/></pattern></defs>
 <g>
-<text x="2" y="38" font-size="43" class="value" >6.762</text>
+<text x="2" y="38" font-size="43" class="value" >6.770</text>
 <text x="2" y="58" font-size="15" class="label" >GitHub-Beiträge</text>
-<text x="145" y="38" font-size="43" class="value" >162</text>
+<text x="145" y="38" font-size="43" class="value" >163</text>
 <text x="145" y="58" font-size="15" class="label" >Aktive Tage</text>
 <text x="285" y="38" font-size="43" class="value" >491</text>
 <text x="285" y="58" font-size="15" class="label" >Spitzentag</text>
@@ -213,6 +213,7 @@ rect{stroke:#f0f6fc;stroke-opacity:.07}
 <rect data-day="2026-12-15" data-level="1" data-count="3" x="408.53" y="129" width="8.47" height="11" rx="2" class="l1"><title>15. Dez 2026 · 3 Beiträge</title></rect>
 <rect data-day="2026-12-16" data-level="1" data-count="35" x="408.53" y="143" width="8.47" height="11" rx="2" class="l1"><title>16. Dez 2026 · 35 Beiträge</title></rect>
 <rect data-day="2026-12-17" data-level="1" data-count="32" x="408.53" y="157" width="8.47" height="11" rx="2" class="l1"><title>17. Dez 2026 · 32 Beiträge</title></rect>
+<rect data-day="2026-12-18" data-level="1" data-count="8" x="408.53" y="171" width="8.47" height="11" rx="2" class="l1"><title>18. Dez 2026 · 8 Beiträge</title></rect>
 <text x="23" y="125" font-size="11" class="muted" text-anchor="end">Mo</text>
 <text x="23" y="167" font-size="11" class="muted" text-anchor="end">Do</text>
 <text x="23" y="209" font-size="11" class="muted" text-anchor="end">So</text>
